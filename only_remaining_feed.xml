@@ -14,8 +14,8 @@
     <atom:link href="https://datojulien.github.io/GTRSS/only_remaining_feed.xml" rel="self" type="application/rss+xml" />
     <language>fr</language>
     <copyright>Copyright RTL</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 00:12:48 GMT</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 00:12:48 GMT</pubDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:25:32 GMT</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 08:25:32 GMT</pubDate>
     <webMaster>feeds@audiomeans.fr (Audiomeans)</webMaster>
     <generator>Audiomeans (https://www.audiomeans.fr)</generator>
     <itunes:subtitle>Les Grosses Têtes</itunes:subtitle>
@@ -45,6 +45,33 @@
     <ns3:category text="Comedy" />
     <ns4:person role="host">RTL</ns4:person>
     <ns4:txt purpose="smartlink">https://audmns.com/wMVyhOC</ns4:txt>
+    <item>
+      <title>LE MEILLEUR DE BOUVARD - Quand les enfants cachent bien leur jeu... les blagues  de J. Balutin et P. Chevallier</title>
+      <guid isPermaLink="false">0d4d820c-891b-4d32-9129-59fa43259d06</guid>
+      <description>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. D'un homme qui découvre l'affreuse vérité sur le fils de son voisin au petit garçon qui pose une question d'apparence naïve à ses grands-parents... Découvrez dans ce podcast deux blagues qui montrent des enfants  signées Jacques Balutin et Philippe Chevallier !&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
+      <ns5:encoded>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. D'un homme qui découvre l'affreuse vérité sur le fils de son voisin au petit garçon qui pose une question d'apparence naïve à ses grands-parents... Découvrez dans ce podcast deux blagues qui montrent des enfants  signées Jacques Balutin et Philippe Chevallier !&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
+      <pubDate>Mon, 30 Nov 2026 01:00:00 GMT</pubDate>
+      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/0d4d820c-891b-4d32-9129-59fa43259d06.mp3?_=1795810215" length="1335441" type="audio/mpeg" />
+      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
+      <itunes:summary>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. D'un homme qui découvre l'affreuse vérité sur le fils de son voisin au petit garçon qui pose une question d'apparence naïve à ses grands-parents... Découvrez dans ce podcast deux blagues qui montrent des enfants  signées Jacques Balutin et Philippe Chevallier !
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
+      <ns3:description>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. D'un homme qui découvre l'affreuse vérité sur le fils de son voisin au petit garçon qui pose une question d'apparence naïve à ses grands-parents... Découvrez dans ce podcast deux blagues qui montrent des enfants  signées Jacques Balutin et Philippe Chevallier !
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
+      <itunes:author>Laurent Ruquier</itunes:author>
+      <author>Laurent Ruquier</author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:subtitle>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. D'un homme qui découvre l'affreuse vérité sur le fils de son voisin au petit garçon qui pose une question d'apparence naïve à ses grands-parents... Découvrez da...</itunes:subtitle>
+      <itunes:block>no</itunes:block>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:23</itunes:duration>
+      <itunes:image href="https://static.audiomeans.fr/img/episode/3507bd2a-721b-4e1d-b43e-9fce657c70f5.jpg" />
+      <ns3:image href="https://static.audiomeans.fr/img/episode/3507bd2a-721b-4e1d-b43e-9fce657c70f5.jpg" />
+      <ns4:person role="host">Laurent Ruquier</ns4:person>
+      <ns4:txt purpose="smartlink">https://audmns.com/dyXaaci</ns4:txt>
+      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
+    </item>
     <item>
       <title>BEST OF - Les 10 meilleures blagues du dimanche 29 novembre 2026</title>
       <guid isPermaLink="false">b1b7f041-06fc-4cdf-b720-5e7dab9418fc</guid>
