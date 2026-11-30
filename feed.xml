@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:24:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:31:18 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -24,6 +24,26 @@
     </itunes:owner>
     <itunes:subtitle>Flux personnel généré depuis le site Radio France</itunes:subtitle>
     <itunes:summary>Un flux RSS personnel qui récupère les épisodes depuis le site web de France Culture lorsque le flux officiel n’est pas encore à jour.</itunes:summary>
+    <item>
+      <title>Claude Monet, la vie en mouvement : épisode du podcast Monet, Cassatt et les impressionnistes</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/claude-monet-la-vie-en-mouvement-4617838</link>
+      <description>AUDIO Monet, Cassatt et les impressionnistes, épisode : Claude Monet, la vie en mouvement. Une série inédite proposée par France Culture. Écoutez Claude Monet, la vie en mouvement, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO Monet, Cassatt et les impressionnistes, épisode : Claude Monet, la vie en mouvement. Une série inédite proposée par France Culture. Écoutez Claude Monet, la vie en mouvement, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/claude-monet-la-vie-en-mouvement-4617838">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/a9dfea1b-7259-4f0d-ba21-72ac387b7197/300x300" alt="Claude Monet, la vie en mouvement : épisode du podcast Monet, Cassatt et les impressionnistes" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/claude-monet-la-vie-en-mouvement-4617838</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-30.11.2026-ITEMA_24773230-2026C36128S0334-NET_MFC_E129A79E-3DEF-4D69-9655-8FC2B2CB65A2-25-2cb1df085b435ab472f686b1b0f514ab.m4a" length="85305937" type="audio/mp4"/>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>58:46</itunes:duration>
+      <itunes:subtitle>AUDIO Monet, Cassatt et les impressionnistes, épisode : Claude Monet, la vie en mouvement. Une série inédite proposée par France Culture. Écoutez Claude Monet, la vie en mouvement, et découvrez nos podcasts en ligne.</itunes:subtitle>
+      <itunes:summary>AUDIO Monet, Cassatt et les impressionnistes, épisode : Claude Monet, la vie en mouvement. Une série inédite proposée par France Culture. Écoutez Claude Monet, la vie en mouvement, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
     <item>
       <title>Des slogans à la performance, l'art de manifester : épisode du podcast Manifester, une histoire de fête | France Culture</title>
       <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/des-slogans-a-la-performance-l-art-de-manifester-6530920</link>
