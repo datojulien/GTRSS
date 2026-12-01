@@ -14,8 +14,8 @@
     <atom:link href="https://datojulien.github.io/GTRSS/only_remaining_feed.xml" rel="self" type="application/rss+xml" />
     <language>fr</language>
     <copyright>Copyright RTL</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 22:31:56 GMT</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 22:31:56 GMT</pubDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:47:57 GMT</lastBuildDate>
+    <pubDate>Tue, 01 Dec 2026 11:47:57 GMT</pubDate>
     <webMaster>feeds@audiomeans.fr (Audiomeans)</webMaster>
     <generator>Audiomeans (https://www.audiomeans.fr)</generator>
     <itunes:subtitle>Les Grosses Têtes</itunes:subtitle>
@@ -45,6 +45,64 @@
     <ns3:category text="Comedy" />
     <ns4:person role="host">RTL</ns4:person>
     <ns4:txt purpose="smartlink">https://audmns.com/wMVyhOC</ns4:txt>
+    <item>
+      <title>LE MEILLEUR DE RUQUIER - Le perroquet qui n'a pas sa langue dans sa poche... L'histoire drôle de Fog</title>
+      <guid isPermaLink="false">923ee5e4-4928-40cf-92c3-a0bf9c0615a1</guid>
+      <description>&lt;p&gt;Un perroquet marseillais qui a la langue bien pendue, un homme pris en flagrant délit de frottage dans les transports et un petit garçon qui surprend ses parents en pleine nuit... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses Têtes de Laurent Ruquier.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Tous les jours, en podcast, retrouvez une compilation des meilleures blagues de vos Grosses Têtes préférées. &lt;/em&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
+      <ns5:encoded>&lt;p&gt;Un perroquet marseillais qui a la langue bien pendue, un homme pris en flagrant délit de frottage dans les transports et un petit garçon qui surprend ses parents en pleine nuit... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses Têtes de Laurent Ruquier.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Tous les jours, en podcast, retrouvez une compilation des meilleures blagues de vos Grosses Têtes préférées. &lt;/em&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
+      <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate>
+      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/923ee5e4-4928-40cf-92c3-a0bf9c0615a1.mp3?_=1796121637" length="2451259" type="audio/mpeg" />
+      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
+      <itunes:summary>Un perroquet marseillais qui a la langue bien pendue, un homme pris en flagrant délit de frottage dans les transports et un petit garçon qui surprend ses parents en pleine nuit... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses Têtes de Laurent Ruquier.
+Tous les jours, en podcast, retrouvez une compilation des meilleures blagues de vos Grosses Têtes préférées.
+
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
+      <ns3:description>Un perroquet marseillais qui a la langue bien pendue, un homme pris en flagrant délit de frottage dans les transports et un petit garçon qui surprend ses parents en pleine nuit... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses Têtes de Laurent Ruquier.
+Tous les jours, en podcast, retrouvez une compilation des meilleures blagues de vos Grosses Têtes préférées.
+
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
+      <itunes:author>Laurent Ruquier</itunes:author>
+      <author>Laurent Ruquier</author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:subtitle>Un perroquet marseillais qui a la langue bien pendue, un homme pris en flagrant délit de frottage dans les transports et un petit garçon qui surprend ses parents en pleine nuit... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses Têtes d...</itunes:subtitle>
+      <itunes:block>no</itunes:block>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>02:33</itunes:duration>
+      <itunes:image href="https://static.audiomeans.fr/img/episode/07aeabb6-0029-4a14-9612-f416d80d3a1d.jpg" />
+      <ns3:image href="https://static.audiomeans.fr/img/episode/07aeabb6-0029-4a14-9612-f416d80d3a1d.jpg" />
+      <ns4:person role="host">Laurent Ruquier</ns4:person>
+      <ns4:txt purpose="smartlink">https://audmns.com/DpMjuTZ</ns4:txt>
+      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
+    </item>
+    <item>
+      <title>LE MEILLEUR DE BOUVARD - Les coutumes chinoises et françaises... Les blagues de P. Chevallier et J. Mailhot</title>
+      <guid isPermaLink="false">501dbcac-c3b1-44da-8958-c8c4285e856e</guid>
+      <description>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard.  D'un dissident chinois qui demande l'exil en France pour une raison bien particulière, au chinois qui dépose un bol de riz sur la tombe de son père, découvrez dans cet extrait deux blagues signées Philippe Chevallier et Jacques Mailhot. &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
+      <ns5:encoded>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard.  D'un dissident chinois qui demande l'exil en France pour une raison bien particulière, au chinois qui dépose un bol de riz sur la tombe de son père, découvrez dans cet extrait deux blagues signées Philippe Chevallier et Jacques Mailhot. &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
+      <pubDate>Tue, 01 Dec 2026 01:00:00 GMT</pubDate>
+      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/501dbcac-c3b1-44da-8958-c8c4285e856e.mp3?_=1796058308" length="1117347" type="audio/mpeg" />
+      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
+      <itunes:summary>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard.  D'un dissident chinois qui demande l'exil en France pour une raison bien particulière, au chinois qui dépose un bol de riz sur la tombe de son père, découvrez dans cet extrait deux blagues signées Philippe Chevallier et Jacques Mailhot.
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
+      <ns3:description>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard.  D'un dissident chinois qui demande l'exil en France pour une raison bien particulière, au chinois qui dépose un bol de riz sur la tombe de son père, découvrez dans cet extrait deux blagues signées Philippe Chevallier et Jacques Mailhot.
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
+      <itunes:author>Laurent Ruquier</itunes:author>
+      <author>Laurent Ruquier</author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:subtitle>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard.  D'un dissident chinois qui demande l'exil en France pour une raison bien particulière, au chinois qui dépose un bol de riz sur la tombe de son père, découvrez ...</itunes:subtitle>
+      <itunes:block>no</itunes:block>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:09</itunes:duration>
+      <itunes:image href="https://static.audiomeans.fr/img/episode/2bdf0846-bbc9-4ce4-a608-63d6a00e4675.jpg" />
+      <ns3:image href="https://static.audiomeans.fr/img/episode/2bdf0846-bbc9-4ce4-a608-63d6a00e4675.jpg" />
+      <ns4:person role="host">Laurent Ruquier</ns4:person>
+      <ns4:txt purpose="smartlink">https://audmns.com/olirAFV</ns4:txt>
+      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
+    </item>
     <item>
       <title>LES IMMANQUABLES - Le meilleur de l'émission du 30 novembre 2026</title>
       <guid isPermaLink="false">d3bce897-e6dd-4d57-903d-75a8b40375f5</guid>
