@@ -2,23 +2,37 @@ name: Update Podcast Feeds
 
 on:
   schedule:
-    - cron: "15 * * * *"
+    - cron: "15,45 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/update-feeds.yml"
+      - "build_*.py"
+      - "keep_integrale.py"
+      - "requirements*.txt"
+      - "pytest.ini"
+      - "tests/**"
 
 permissions:
   contents: write
 
 concurrency:
   group: gtrss-feed-update
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   update-feeds:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 20
 
     steps:
-      - name: Checkout repository
+      - name: Checkout latest main
         uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -30,29 +44,32 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y xsltproc
 
-      - name: Install Python dependencies
-        run: pip install -r requirements-dev.txt
-
-      - name: Run offline tests
+      - name: Build, validate and publish feeds with safe retries
+        shell: bash
         run: |
-          python -m py_compile build_feed.py build_rollin_feed.py build_bachelot_feed.py keep_integrale.py
-          pytest
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
 
-      - name: Build France Culture feed
-        run: python build_feed.py
+          for attempt in 1 2 3; do
+            echo "::group::Feed update attempt ${attempt}/3"
+            # A rerun must use today's branch tip, not the original event SHA.
+            # This is a disposable CI checkout; never rebase generated XML.
+            git fetch origin +refs/heads/main:refs/remotes/origin/main
+            git reset --hard origin/main
+            base_sha="$(git rev-parse HEAD)"
 
-      - name: Build France Inter Rollin feed
-        run: python build_rollin_feed.py
+            pip install -r requirements-dev.txt
 
-      - name: Build France Musique Bachelot feed
-        run: python build_bachelot_feed.py
+            python -m py_compile build_feed.py build_rollin_feed.py build_bachelot_feed.py keep_integrale.py
+            pytest
 
-      - name: Build Grosses Têtes feeds
-        run: python keep_integrale.py
+            python build_feed.py
+            python build_rollin_feed.py
+            python build_bachelot_feed.py
+            python keep_integrale.py
 
-      - name: Validate generated feeds
-        run: |
-          python - <<'PY'
+            python - <<'PY'
           import xml.etree.ElementTree as ET
           for path in [
               "feed.xml",
@@ -69,27 +86,43 @@ jobs:
               ET.parse(path)
               print(f"{path}: ok")
           PY
-          xsltproc feed-style.xsl feed.xml >/tmp/cours-histoire.html
-          xsltproc francois-rollin-style.xsl francois-rollin-feed.xml >/tmp/francois-rollin.html
-          xsltproc roselyne-bachelot-style.xsl roselyne-bachelot-feed.xml >/tmp/roselyne-bachelot.html
-          xsltproc grosses-tetes-style.xsl only_integrale_feed.xml >/tmp/grosses-tetes-integrale.html
-          xsltproc grosses-tetes-style.xsl only_best_feed.xml >/tmp/grosses-tetes-best.html
-          xsltproc grosses-tetes-style.xsl only_remaining_feed.xml >/tmp/grosses-tetes-remaining.html
+            xsltproc feed-style.xsl feed.xml >/tmp/cours-histoire.html
+            xsltproc francois-rollin-style.xsl francois-rollin-feed.xml >/tmp/francois-rollin.html
+            xsltproc roselyne-bachelot-style.xsl roselyne-bachelot-feed.xml >/tmp/roselyne-bachelot.html
+            xsltproc grosses-tetes-style.xsl only_integrale_feed.xml >/tmp/grosses-tetes-integrale.html
+            xsltproc grosses-tetes-style.xsl only_best_feed.xml >/tmp/grosses-tetes-best.html
+            xsltproc grosses-tetes-style.xsl only_remaining_feed.xml >/tmp/grosses-tetes-remaining.html
 
-      - name: Commit updated feeds
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add \
-            feed.xml feed-style.xsl episodes.json \
-            francois-rollin-feed.xml francois-rollin-style.xsl francois-rollin-episodes.json \
-            roselyne-bachelot-feed.xml roselyne-bachelot-style.xsl roselyne-bachelot-episodes.json \
-            only_integrale_feed.xml only_best_feed.xml only_remaining_feed.xml \
-            grosses-tetes-style.xsl
-          if git diff --cached --quiet; then
-            echo "No feed changes to commit"
-          else
+            git add \
+              feed.xml feed-style.xsl episodes.json \
+              francois-rollin-feed.xml francois-rollin-style.xsl francois-rollin-episodes.json \
+              roselyne-bachelot-feed.xml roselyne-bachelot-style.xsl roselyne-bachelot-episodes.json \
+              only_integrale_feed.xml only_best_feed.xml only_remaining_feed.xml \
+              grosses-tetes-style.xsl
+
+            if git diff --cached --quiet; then
+              echo "No feed changes to commit"
+              echo "::endgroup::"
+              exit 0
+            fi
+
             git commit -m "Update podcast feeds"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
-            git push origin HEAD:"${GITHUB_REF_NAME}"
-          fi
+            # A normal fast-forward push protects any concurrent human edits.
+            if git push origin HEAD:refs/heads/main; then
+              echo "::endgroup::"
+              exit 0
+            fi
+
+            # If main moved during generation, rebuild from the new tip.
+            # If the push failed for another reason, fail visibly instead.
+            git fetch origin +refs/heads/main:refs/remotes/origin/main
+            if [ "$(git rev-parse origin/main)" = "$base_sha" ]; then
+              echo "::error::Push failed without a concurrent branch update."
+              exit 1
+            fi
+            echo "::warning::main changed during generation; rebuilding from its latest tip."
+            echo "::endgroup::"
+          done
+
+          echo "::error::Could not publish feeds after three attempts."
+          exit 1
