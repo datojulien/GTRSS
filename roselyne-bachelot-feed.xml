@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/roselyne-bachelot-feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:30:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:52:45 +0000</lastBuildDate>
     <itunes:author>France Musique</itunes:author>
     <itunes:category text="Music"/>
     <itunes:explicit>no</itunes:explicit>
@@ -24,6 +24,26 @@
     </itunes:owner>
     <itunes:subtitle>Flux personnel généré depuis le site Radio France</itunes:subtitle>
     <itunes:summary>Un flux RSS personnel qui récupère les épisodes depuis le site web de France Musique lorsque le flux officiel n’est pas encore à jour.</itunes:summary>
+    <item>
+      <title>Le chant choral, une pratique ouverte à toutes et tous ?</title>
+      <link>https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/le-chant-choral-une-pratique-ouverte-a-toutes-et-tous-1117780</link>
+      <description>À l'occasion des États du chant choral à la Philharmonie de Paris, Roselyne Bachelot se livre sur son rapport à cette pratique vocale. Plus accessibles que l'apprentissage d'un instrument, les chœurs et chorales offrent une expérience active de la musique et une découverte d'un large répertoire.</description>
+      <content:encoded><![CDATA[
+        <p>À l&#x27;occasion des États du chant choral à la Philharmonie de Paris, Roselyne Bachelot se livre sur son rapport à cette pratique vocale. Plus accessibles que l&#x27;apprentissage d&#x27;un instrument, les chœurs et chorales offrent une expérience active de la musique et une découverte d&#x27;un large répertoire.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/le-chant-choral-une-pratique-ouverte-a-toutes-et-tous-1117780">France Musique</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/4fe103ef-e39b-4202-be30-e9c67958b3c6/300x300" alt="Le chant choral, une pratique ouverte à toutes et tous ?" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/le-chant-choral-une-pratique-ouverte-a-toutes-et-tous-1117780</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26865-03.12.2026-ITEMA_24777225-2026M26307S0337-NET_MFM_2F09C3E8-A2DA-44B7-B0F5-DBDA1A413011-25-f96e9826a3a284af64b0affa7a0d49b9.m4a" length="13840359" type="audio/mp4"/>
+      <pubDate>Thu, 03 Dec 2026 07:45:00 +0000</pubDate>
+      <itunes:author>France Musique</itunes:author>
+      <itunes:duration>9:31</itunes:duration>
+      <itunes:subtitle>À l'occasion des États du chant choral à la Philharmonie de Paris, Roselyne Bachelot se livre sur son rapport à cette pratique vocale. Plus accessibles que l'apprentissage d'un instrument, les chœurs et chorales offrent une expérience active de la musique</itunes:subtitle>
+      <itunes:summary>À l'occasion des États du chant choral à la Philharmonie de Paris, Roselyne Bachelot se livre sur son rapport à cette pratique vocale. Plus accessibles que l'apprentissage d'un instrument, les chœurs et chorales offrent une expérience active de la musique et une découverte d'un large répertoire.</itunes:summary>
+    </item>
     <item>
       <title>La "folie" dans l'opéra : une affaire de femmes ?</title>
       <link>https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/la-folie-dans-l-opera-une-affaire-de-femmes-4011369</link>
