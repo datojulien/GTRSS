@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:55:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:16:47 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -3703,6 +3703,26 @@
       <itunes:duration>51:13</itunes:duration>
       <itunes:subtitle>AUDIO Tant qu’il y aura des riches, une histoire des inégalités, épisode : L'impôt peut-il nous sauver des inégalités ?. Une série inédite proposée par France Culture. Écoutez L'impôt peut-il nous sauver des inégalités ?, et découvrez nos podcasts en lign</itunes:subtitle>
       <itunes:summary>AUDIO Tant qu’il y aura des riches, une histoire des inégalités, épisode : L'impôt peut-il nous sauver des inégalités ?. Une série inédite proposée par France Culture. Écoutez L'impôt peut-il nous sauver des inégalités ?, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
+    <item>
+      <title>Pétitions, meetings, placets : une histoire de la prise de parole</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/petitions-meetings-placets-une-histoire-de-la-prise-de-parole-5477251</link>
+      <description>Twitter, Facebook et autres réseaux sociaux sont nos porte-voix qui dispersent indignations, coups de gueule et approbations. Diantre, comment faisait-on autrefois pour partager son opinion dans l'espace public ?</description>
+      <content:encoded><![CDATA[
+        <p>Twitter, Facebook et autres réseaux sociaux sont nos porte-voix qui dispersent indignations, coups de gueule et approbations. Diantre, comment faisait-on autrefois pour partager son opinion dans l&#x27;espace public ?</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/petitions-meetings-placets-une-histoire-de-la-prise-de-parole-5477251">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/5d131cb3-15cf-4cc9-b211-e5358a18208e/300x300" alt="Pétitions, meetings, placets : une histoire de la prise de parole" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/petitions-meetings-placets-une-histoire-de-la-prise-de-parole-5477251</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-06.12.2026-ITEMA_24781528-2020C36128S0290-NET_MFC_0E4ED579-9B2D-462F-B1B4-7C35B6406C5E-25-a4321b653e0241896683aa60dbd74e4a.m4a" length="75283358" type="audio/mp4"/>
+      <pubDate>Fri, 16 Oct 2020 07:06:20 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>51:51</itunes:duration>
+      <itunes:subtitle>Twitter, Facebook et autres réseaux sociaux sont nos porte-voix qui dispersent indignations, coups de gueule et approbations. Diantre, comment faisait-on autrefois pour partager son opinion dans l'espace public ?</itunes:subtitle>
+      <itunes:summary>Twitter, Facebook et autres réseaux sociaux sont nos porte-voix qui dispersent indignations, coups de gueule et approbations. Diantre, comment faisait-on autrefois pour partager son opinion dans l'espace public ?</itunes:summary>
     </item>
     <item>
       <title>La République, un jeu d’enfant ? : épisode 4/4 du podcast Histoire des expériences républicaines | France Culture</title>
