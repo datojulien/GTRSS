@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:35:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:10:29 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -24,6 +24,26 @@
     </itunes:owner>
     <itunes:subtitle>Flux personnel généré depuis le site Radio France</itunes:subtitle>
     <itunes:summary>Un flux RSS personnel qui récupère les épisodes depuis le site web de France Culture lorsque le flux officiel n’est pas encore à jour.</itunes:summary>
+    <item>
+      <title>Du sanctuaire au gymnase, associations à la sauce grecque : épisode du podcast Associations, histoires de solidarités | France Culture</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/du-sanctuaire-au-gymnase-associations-a-la-sauce-grecque-3240120</link>
+      <description>AUDIO Associations, histoires de solidarités, épisode : Du sanctuaire au gymnase, associations à la sauce grecque. Une série inédite proposée par France Culture. Écoutez Du sanctuaire au gymnase, associations à la sauce grecque, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO Associations, histoires de solidarités, épisode : Du sanctuaire au gymnase, associations à la sauce grecque. Une série inédite proposée par France Culture. Écoutez Du sanctuaire au gymnase, associations à la sauce grecque, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/du-sanctuaire-au-gymnase-associations-a-la-sauce-grecque-3240120">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/b63eecbf-d4c3-4720-bf5a-9761c999f2c5/300x300" alt="Du sanctuaire au gymnase, associations à la sauce grecque : épisode du podcast Associations, histoires de solidarités | France Culture" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/du-sanctuaire-au-gymnase-associations-a-la-sauce-grecque-3240120</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-07.12.2026-ITEMA_24782611-2026C36128E0030-NET_MFC_8D36ACA8-8451-431C-8DCC-CFB7AC6E13ED-25-23bf486d280de42e937def3165a26df9.m4a" length="85363121" type="audio/mp4"/>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>58:48</itunes:duration>
+      <itunes:subtitle>AUDIO Associations, histoires de solidarités, épisode : Du sanctuaire au gymnase, associations à la sauce grecque. Une série inédite proposée par France Culture. Écoutez Du sanctuaire au gymnase, associations à la sauce grecque, et découvrez nos podcasts </itunes:subtitle>
+      <itunes:summary>AUDIO Associations, histoires de solidarités, épisode : Du sanctuaire au gymnase, associations à la sauce grecque. Une série inédite proposée par France Culture. Écoutez Du sanctuaire au gymnase, associations à la sauce grecque, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
     <item>
       <title>Charlemagne et ses mythes, une histoire bien fleurie</title>
       <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/charlemagne-et-ses-mythes-une-histoire-bien-fleurie-9822542</link>
