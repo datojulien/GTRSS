@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:04:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:16:17 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -24,6 +24,26 @@
     </itunes:owner>
     <itunes:subtitle>Flux personnel généré depuis le site Radio France</itunes:subtitle>
     <itunes:summary>Un flux RSS personnel qui récupère les épisodes depuis le site web de France Culture lorsque le flux officiel n’est pas encore à jour.</itunes:summary>
+    <item>
+      <title>Confréries médiévales, se rassembler en toute piété : épisode du podcast Associations, histoires de solidarités | France Culture</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/confreries-medievales-se-rassembler-en-toute-piete-8438758</link>
+      <description>AUDIO Associations, histoires de solidarités, épisode : Confréries médiévales, se rassembler en toute piété. Une série inédite proposée par France Culture. Écoutez Confréries médiévales, se rassembler en toute piété, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO Associations, histoires de solidarités, épisode : Confréries médiévales, se rassembler en toute piété. Une série inédite proposée par France Culture. Écoutez Confréries médiévales, se rassembler en toute piété, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/confreries-medievales-se-rassembler-en-toute-piete-8438758">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/972fc398-ef5e-40bc-b717-2b98f7baaf81/300x300" alt="Confréries médiévales, se rassembler en toute piété : épisode du podcast Associations, histoires de solidarités | France Culture" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/confreries-medievales-se-rassembler-en-toute-piete-8438758</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-08.12.2026-ITEMA_24784222-2026C36128S0342-NET_MFC_D74FD38D-48BC-4E86-B798-4B6919C10F5B-25-8786c3d1245fcf6f636038c48e71ef8c.m4a" length="84731400" type="audio/mp4"/>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>58:22</itunes:duration>
+      <itunes:subtitle>AUDIO Associations, histoires de solidarités, épisode : Confréries médiévales, se rassembler en toute piété. Une série inédite proposée par France Culture. Écoutez Confréries médiévales, se rassembler en toute piété, et découvrez nos podcasts en ligne.</itunes:subtitle>
+      <itunes:summary>AUDIO Associations, histoires de solidarités, épisode : Confréries médiévales, se rassembler en toute piété. Une série inédite proposée par France Culture. Écoutez Confréries médiévales, se rassembler en toute piété, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
     <item>
       <title>Du sanctuaire au gymnase, associations à la sauce grecque : épisode du podcast Associations, histoires de solidarités | France Culture</title>
       <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/du-sanctuaire-au-gymnase-associations-a-la-sauce-grecque-3240120</link>
