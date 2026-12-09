@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 00:21:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:02:16 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -143,6 +143,26 @@
       <itunes:duration>19:30</itunes:duration>
       <itunes:subtitle>AUDIO Regards sur la Seconde Guerre mondiale, épisode : De Pearl Harbor à Hiroshima, la guerre dans le Pacifique. Une série inédite proposée par France Culture. Écoutez De Pearl Harbor à Hiroshima, la guerre dans le Pacifique, et découvrez nos podcasts en</itunes:subtitle>
       <itunes:summary>AUDIO Regards sur la Seconde Guerre mondiale, épisode : De Pearl Harbor à Hiroshima, la guerre dans le Pacifique. Une série inédite proposée par France Culture. Écoutez De Pearl Harbor à Hiroshima, la guerre dans le Pacifique, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
+    <item>
+      <title>Associations, un lien vaut mieux que deux tu l’auras : épisode du podcast Associations, histoires de solidarités | France Culture</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/associations-un-lien-vaut-mieux-que-deux-tu-l-auras-4580015</link>
+      <description>AUDIO Associations, histoires de solidarités, épisode : Associations, un lien vaut mieux que deux tu l’auras. Une série inédite proposée par France Culture. Écoutez Associations, un lien vaut mieux que deux tu l’auras, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO Associations, histoires de solidarités, épisode : Associations, un lien vaut mieux que deux tu l’auras. Une série inédite proposée par France Culture. Écoutez Associations, un lien vaut mieux que deux tu l’auras, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/associations-un-lien-vaut-mieux-que-deux-tu-l-auras-4580015">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/7e53b469-f9d9-45ad-a841-c5d82f38c57d/300x300" alt="Associations, un lien vaut mieux que deux tu l’auras : épisode du podcast Associations, histoires de solidarités | France Culture" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/associations-un-lien-vaut-mieux-que-deux-tu-l-auras-4580015</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-09.12.2026-ITEMA_24785754-2026C36128S0343-NET_MFC_265E86BA-B9D3-459D-BE73-9CB90371AB62-25-3f72c4904751cb898a119e785f96db53.m4a" length="85207050" type="audio/mp4"/>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>58:42</itunes:duration>
+      <itunes:subtitle>AUDIO Associations, histoires de solidarités, épisode : Associations, un lien vaut mieux que deux tu l’auras. Une série inédite proposée par France Culture. Écoutez Associations, un lien vaut mieux que deux tu l’auras, et découvrez nos podcasts en ligne.</itunes:subtitle>
+      <itunes:summary>AUDIO Associations, histoires de solidarités, épisode : Associations, un lien vaut mieux que deux tu l’auras. Une série inédite proposée par France Culture. Écoutez Associations, un lien vaut mieux que deux tu l’auras, et découvrez nos podcasts en ligne.</itunes:summary>
     </item>
     <item>
       <title>Confréries médiévales, se rassembler en toute piété : épisode du podcast Associations, histoires de solidarités | France Culture</title>
