@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/roselyne-bachelot-feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:07:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:18:29 +0000</lastBuildDate>
     <itunes:author>France Musique</itunes:author>
     <itunes:category text="Music"/>
     <itunes:explicit>no</itunes:explicit>
@@ -24,6 +24,26 @@
     </itunes:owner>
     <itunes:subtitle>Flux personnel généré depuis le site Radio France</itunes:subtitle>
     <itunes:summary>Un flux RSS personnel qui récupère les épisodes depuis le site web de France Musique lorsque le flux officiel n’est pas encore à jour.</itunes:summary>
+    <item>
+      <title>50 ans de la mort d'André Malraux : un héritage musical toujours débattu</title>
+      <link>https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/50-ans-de-la-mort-d-andre-malraux-un-heritage-musical-toujours-debattu-7173110</link>
+      <description>Cette année, nous célébrons le 50e anniversaire de la disparition d'André Malraux, fondateur de l'Orchestre de Paris en 1967. Pourtant, la musique n'a pas toujours été la priorité du ministre, à une époque où l'avant-gardisme de Boulez divisait le milieu musical. Un débat encore vivace aujourd'hui.</description>
+      <content:encoded><![CDATA[
+        <p>Cette année, nous célébrons le 50e anniversaire de la disparition d&#x27;André Malraux, fondateur de l&#x27;Orchestre de Paris en 1967. Pourtant, la musique n&#x27;a pas toujours été la priorité du ministre, à une époque où l&#x27;avant-gardisme de Boulez divisait le milieu musical. Un débat encore vivace aujourd&#x27;hui.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/50-ans-de-la-mort-d-andre-malraux-un-heritage-musical-toujours-debattu-7173110">France Musique</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/3a2ee796-dbf1-4374-998d-f45516fdf1fc/300x300" alt="50 ans de la mort d&#x27;André Malraux : un héritage musical toujours débattu" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/50-ans-de-la-mort-d-andre-malraux-un-heritage-musical-toujours-debattu-7173110</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26865-10.12.2026-ITEMA_24786559-2026M26307S0344-NET_MFM_061353E3-C204-4F23-B8CE-F48E14FA4B1E-25-23abeb0bf00097a9ab2585edb636ce8b.m4a" length="9711050" type="audio/mp4"/>
+      <pubDate>Thu, 10 Dec 2026 07:45:00 +0000</pubDate>
+      <itunes:author>France Musique</itunes:author>
+      <itunes:duration>6:40</itunes:duration>
+      <itunes:subtitle>Cette année, nous célébrons le 50e anniversaire de la disparition d'André Malraux, fondateur de l'Orchestre de Paris en 1967. Pourtant, la musique n'a pas toujours été la priorité du ministre, à une époque où l'avant-gardisme de Boulez divisait le milieu </itunes:subtitle>
+      <itunes:summary>Cette année, nous célébrons le 50e anniversaire de la disparition d'André Malraux, fondateur de l'Orchestre de Paris en 1967. Pourtant, la musique n'a pas toujours été la priorité du ministre, à une époque où l'avant-gardisme de Boulez divisait le milieu musical. Un débat encore vivace aujourd'hui.</itunes:summary>
+    </item>
     <item>
       <title>Le chant choral, une pratique ouverte à toutes et tous ?</title>
       <link>https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/le-chant-choral-une-pratique-ouverte-a-toutes-et-tous-1117780</link>

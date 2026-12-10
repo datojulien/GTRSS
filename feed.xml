@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:07:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:17:45 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -143,6 +143,26 @@
       <itunes:duration>19:30</itunes:duration>
       <itunes:subtitle>AUDIO Regards sur la Seconde Guerre mondiale, épisode : De Pearl Harbor à Hiroshima, la guerre dans le Pacifique. Une série inédite proposée par France Culture. Écoutez De Pearl Harbor à Hiroshima, la guerre dans le Pacifique, et découvrez nos podcasts en</itunes:subtitle>
       <itunes:summary>AUDIO Regards sur la Seconde Guerre mondiale, épisode : De Pearl Harbor à Hiroshima, la guerre dans le Pacifique. Une série inédite proposée par France Culture. Écoutez De Pearl Harbor à Hiroshima, la guerre dans le Pacifique, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
+    <item>
+      <title>Association loi 1901, une histoire à but non lucratif : épisode du podcast Associations, histoires de solidarités | France Culture</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/association-loi-1901-une-histoire-a-but-non-lucratif-2530222</link>
+      <description>AUDIO Associations, histoires de solidarités, épisode : Association loi 1901, une histoire à but non lucratif. Une série inédite proposée par France Culture. Écoutez Association loi 1901, une histoire à but non lucratif, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO Associations, histoires de solidarités, épisode : Association loi 1901, une histoire à but non lucratif. Une série inédite proposée par France Culture. Écoutez Association loi 1901, une histoire à but non lucratif, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/association-loi-1901-une-histoire-a-but-non-lucratif-2530222">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/b821c75c-5883-4790-be1f-684e05cc0587/300x300" alt="Association loi 1901, une histoire à but non lucratif : épisode du podcast Associations, histoires de solidarités | France Culture" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/association-loi-1901-une-histoire-a-but-non-lucratif-2530222</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-10.12.2026-ITEMA_24787291-2026C36128S0344-NET_MFC_78A3BB91-F51D-4E97-A4ED-E580E44DC6B4-25-246eb8d92556967ce2f9590432996220.m4a" length="83983720" type="audio/mp4"/>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>57:51</itunes:duration>
+      <itunes:subtitle>AUDIO Associations, histoires de solidarités, épisode : Association loi 1901, une histoire à but non lucratif. Une série inédite proposée par France Culture. Écoutez Association loi 1901, une histoire à but non lucratif, et découvrez nos podcasts en ligne</itunes:subtitle>
+      <itunes:summary>AUDIO Associations, histoires de solidarités, épisode : Association loi 1901, une histoire à but non lucratif. Une série inédite proposée par France Culture. Écoutez Association loi 1901, une histoire à but non lucratif, et découvrez nos podcasts en ligne.</itunes:summary>
     </item>
     <item>
       <title>Associations, un lien vaut mieux que deux tu l’auras : épisode du podcast Associations, histoires de solidarités | France Culture</title>
