@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Sun, 13 Dec 2026 23:51:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:12:04 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -24,6 +24,26 @@
     </itunes:owner>
     <itunes:subtitle>Flux personnel généré depuis le site Radio France</itunes:subtitle>
     <itunes:summary>Un flux RSS personnel qui récupère les épisodes depuis le site web de France Culture lorsque le flux officiel n’est pas encore à jour.</itunes:summary>
+    <item>
+      <title>Archéologie des dépotoirs, la poubelle pour aller fouiller : épisode du podcast Ordure ! Histoire de déchets | France Culture</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/archeologie-des-depotoirs-la-poubelle-pour-aller-fouiller-6178310</link>
+      <description>AUDIO Ordure ! Histoire de déchets, épisode : Archéologie des dépotoirs, la poubelle pour aller fouiller. Une série inédite proposée par France Culture. Écoutez Archéologie des dépotoirs, la poubelle pour aller fouiller, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO Ordure ! Histoire de déchets, épisode : Archéologie des dépotoirs, la poubelle pour aller fouiller. Une série inédite proposée par France Culture. Écoutez Archéologie des dépotoirs, la poubelle pour aller fouiller, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/archeologie-des-depotoirs-la-poubelle-pour-aller-fouiller-6178310">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/fa7f6647-9798-49fb-b67b-2725f6b12ab7/300x300" alt="Archéologie des dépotoirs, la poubelle pour aller fouiller : épisode du podcast Ordure ! Histoire de déchets | France Culture" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/archeologie-des-depotoirs-la-poubelle-pour-aller-fouiller-6178310</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-14.12.2026-ITEMA_24792008-2026C36128S0348-NET_MFC_1A3D2EAA-4FD5-4088-9FC7-19189CD5364A-25-25a5d366242c61d0a28d6c1ce5508b48.m4a" length="84564383" type="audio/mp4"/>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>58:15</itunes:duration>
+      <itunes:subtitle>AUDIO Ordure ! Histoire de déchets, épisode : Archéologie des dépotoirs, la poubelle pour aller fouiller. Une série inédite proposée par France Culture. Écoutez Archéologie des dépotoirs, la poubelle pour aller fouiller, et découvrez nos podcasts en ligne</itunes:subtitle>
+      <itunes:summary>AUDIO Ordure ! Histoire de déchets, épisode : Archéologie des dépotoirs, la poubelle pour aller fouiller. Une série inédite proposée par France Culture. Écoutez Archéologie des dépotoirs, la poubelle pour aller fouiller, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
     <item>
       <title>Comment expliquer l’arrivée d’Hitler au pouvoir ? : épisode du podcast Défis des années 1930 | France Culture</title>
       <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/comment-expliquer-l-arrivee-d-hitler-au-pouvoir-4943918</link>
