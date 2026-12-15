@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:18:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:31:21 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -24,6 +24,26 @@
     </itunes:owner>
     <itunes:subtitle>Flux personnel généré depuis le site Radio France</itunes:subtitle>
     <itunes:summary>Un flux RSS personnel qui récupère les épisodes depuis le site web de France Culture lorsque le flux officiel n’est pas encore à jour.</itunes:summary>
+    <item>
+      <title>Cloaca Maxima, l'égout et les odeurs à Rome : épisode du podcast Ordure ! Histoire de déchets | France Culture</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/cloaca-maxima-l-egout-et-les-odeurs-a-rome-9286336</link>
+      <description>AUDIO Ordure ! Histoire de déchets, épisode : Cloaca Maxima, l'égout et les odeurs à Rome. Une série inédite proposée par France Culture. Écoutez Cloaca Maxima, l'égout et les odeurs à Rome, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO Ordure ! Histoire de déchets, épisode : Cloaca Maxima, l&#x27;égout et les odeurs à Rome. Une série inédite proposée par France Culture. Écoutez Cloaca Maxima, l&#x27;égout et les odeurs à Rome, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/cloaca-maxima-l-egout-et-les-odeurs-a-rome-9286336">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/27efe2e6-e562-464d-b323-1819b86ff4f9/300x300" alt="Cloaca Maxima, l&#x27;égout et les odeurs à Rome : épisode du podcast Ordure ! Histoire de déchets | France Culture" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/cloaca-maxima-l-egout-et-les-odeurs-a-rome-9286336</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-15.12.2026-ITEMA_24793189-2026C36128S0349-NET_MFC_8ECC06BA-5384-4B27-B4F3-F79E67FADDE8-25-d7fc4b47c723bc9d8744bed5811d6626.m4a" length="85172264" type="audio/mp4"/>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>58:40</itunes:duration>
+      <itunes:subtitle>AUDIO Ordure ! Histoire de déchets, épisode : Cloaca Maxima, l'égout et les odeurs à Rome. Une série inédite proposée par France Culture. Écoutez Cloaca Maxima, l'égout et les odeurs à Rome, et découvrez nos podcasts en ligne.</itunes:subtitle>
+      <itunes:summary>AUDIO Ordure ! Histoire de déchets, épisode : Cloaca Maxima, l'égout et les odeurs à Rome. Une série inédite proposée par France Culture. Écoutez Cloaca Maxima, l'égout et les odeurs à Rome, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
     <item>
       <title>Abd al Malik, faire rimer le passé : épisode du podcast Fou d'histoire | France Culture</title>
       <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/abd-al-malik-faire-rimer-le-passe-9433222</link>
