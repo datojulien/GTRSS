@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:15:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:07:17 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -24,6 +24,26 @@
     </itunes:owner>
     <itunes:subtitle>Flux personnel généré depuis le site Radio France</itunes:subtitle>
     <itunes:summary>Un flux RSS personnel qui récupère les épisodes depuis le site web de France Culture lorsque le flux officiel n’est pas encore à jour.</itunes:summary>
+    <item>
+      <title>Chiffonniers et gadouilleurs, rien ne se perd, tout se transforme : épisode du podcast Ordure ! Histoire de déchets | France Culture</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/chiffonniers-et-gadouilleurs-rien-ne-se-perd-tout-se-transforme-6993622</link>
+      <description>AUDIO Ordure ! Histoire de déchets, épisode : Chiffonniers et gadouilleurs, rien ne se perd, tout se transforme. Une série inédite proposée par France Culture. Écoutez Chiffonniers et gadouilleurs, rien ne se perd, tout se transforme, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO Ordure ! Histoire de déchets, épisode : Chiffonniers et gadouilleurs, rien ne se perd, tout se transforme. Une série inédite proposée par France Culture. Écoutez Chiffonniers et gadouilleurs, rien ne se perd, tout se transforme, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/chiffonniers-et-gadouilleurs-rien-ne-se-perd-tout-se-transforme-6993622">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/af500fa6-f900-48ce-b586-01e8496ad9b3/300x300" alt="Chiffonniers et gadouilleurs, rien ne se perd, tout se transforme : épisode du podcast Ordure ! Histoire de déchets | France Culture" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/chiffonniers-et-gadouilleurs-rien-ne-se-perd-tout-se-transforme-6993622</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-16.12.2026-ITEMA_24795447-2026C36128S0350-NET_MFC_48B2B909-6CBB-4036-8753-68895B760330-25-06240cba285a9bc0681f00fde3255ae7.m4a" length="85513234" type="audio/mp4"/>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>58:54</itunes:duration>
+      <itunes:subtitle>AUDIO Ordure ! Histoire de déchets, épisode : Chiffonniers et gadouilleurs, rien ne se perd, tout se transforme. Une série inédite proposée par France Culture. Écoutez Chiffonniers et gadouilleurs, rien ne se perd, tout se transforme, et découvrez nos pod</itunes:subtitle>
+      <itunes:summary>AUDIO Ordure ! Histoire de déchets, épisode : Chiffonniers et gadouilleurs, rien ne se perd, tout se transforme. Une série inédite proposée par France Culture. Écoutez Chiffonniers et gadouilleurs, rien ne se perd, tout se transforme, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
     <item>
       <title>Cloaca Maxima, l'égout et les odeurs à Rome : épisode du podcast Ordure ! Histoire de déchets | France Culture</title>
       <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/cloaca-maxima-l-egout-et-les-odeurs-a-rome-9286336</link>
