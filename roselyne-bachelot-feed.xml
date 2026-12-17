@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/roselyne-bachelot-feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:18:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:37:34 +0000</lastBuildDate>
     <itunes:author>France Musique</itunes:author>
     <itunes:category text="Music"/>
     <itunes:explicit>no</itunes:explicit>
@@ -24,6 +24,26 @@
     </itunes:owner>
     <itunes:subtitle>Flux personnel généré depuis le site Radio France</itunes:subtitle>
     <itunes:summary>Un flux RSS personnel qui récupère les épisodes depuis le site web de France Musique lorsque le flux officiel n’est pas encore à jour.</itunes:summary>
+    <item>
+      <title>Da Ponte, le librettiste derrière les plus grands opéras de Mozart</title>
+      <link>https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/da-ponte-le-librettiste-derriere-les-plus-grands-operas-de-mozart-3301730</link>
+      <description>Les librettistes restent souvent dans l'ombre des compositeurs, mais cela n'a pas toujours été le cas ! Mozart a étroitement travaillé avec Lorenzo Da Ponte, à qui l'on doit les livrets des "Noces de Figaro", de "Don Giovanni" et de "Così fan tutte", formant ainsi la fameuse "trilogie Da Ponte".</description>
+      <content:encoded><![CDATA[
+        <p>Les librettistes restent souvent dans l&#x27;ombre des compositeurs, mais cela n&#x27;a pas toujours été le cas ! Mozart a étroitement travaillé avec Lorenzo Da Ponte, à qui l&#x27;on doit les livrets des &quot;Noces de Figaro&quot;, de &quot;Don Giovanni&quot; et de &quot;Così fan tutte&quot;, formant ainsi la fameuse &quot;trilogie Da Ponte&quot;.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/da-ponte-le-librettiste-derriere-les-plus-grands-operas-de-mozart-3301730">France Musique</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/8d2c6cde-77a6-416c-82ec-b6b212ec6abd/300x300" alt="Da Ponte, le librettiste derrière les plus grands opéras de Mozart" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/da-ponte-le-librettiste-derriere-les-plus-grands-operas-de-mozart-3301730</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26865-17.12.2026-ITEMA_24796097-2026M26307S0351-NET_MFM_E0F09873-86C1-4046-BC9E-481848B1AF2D-25-c11034ef036737d85c466125eb722d86.m4a" length="9953941" type="audio/mp4"/>
+      <pubDate>Thu, 17 Dec 2026 07:45:00 +0000</pubDate>
+      <itunes:author>France Musique</itunes:author>
+      <itunes:duration>6:50</itunes:duration>
+      <itunes:subtitle>Les librettistes restent souvent dans l'ombre des compositeurs, mais cela n'a pas toujours été le cas ! Mozart a étroitement travaillé avec Lorenzo Da Ponte, à qui l'on doit les livrets des "Noces de Figaro", de "Don Giovanni" et de "Così fan tutte", form</itunes:subtitle>
+      <itunes:summary>Les librettistes restent souvent dans l'ombre des compositeurs, mais cela n'a pas toujours été le cas ! Mozart a étroitement travaillé avec Lorenzo Da Ponte, à qui l'on doit les livrets des "Noces de Figaro", de "Don Giovanni" et de "Così fan tutte", formant ainsi la fameuse "trilogie Da Ponte".</itunes:summary>
+    </item>
     <item>
       <title>50 ans de la mort d'André Malraux : un héritage musical toujours débattu</title>
       <link>https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/50-ans-de-la-mort-d-andre-malraux-un-heritage-musical-toujours-debattu-7173110</link>
