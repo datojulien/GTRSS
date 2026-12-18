@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/francois-rollin-feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:27:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:26:12 +0000</lastBuildDate>
     <itunes:author>France Inter</itunes:author>
     <itunes:category text="Comedy"/>
     <itunes:explicit>no</itunes:explicit>
@@ -24,6 +24,26 @@
     </itunes:owner>
     <itunes:subtitle>Flux personnel généré depuis le site Radio France</itunes:subtitle>
     <itunes:summary>Un flux RSS personnel qui récupère les épisodes depuis le site web de France Inter lorsque le flux officiel n’est pas encore à jour.</itunes:summary>
+    <item>
+      <title>Cache-cache en Perche</title>
+      <link>https://www.radiofrance.fr/franceinter/podcasts/la-semaine-de-campagne-de-francois-rollin/la-semaine-de-campagne-de-francois-rollin-du-vendredi-18-decembre-2026-4182874</link>
+      <description>Cache-cache en Perche</description>
+      <content:encoded><![CDATA[
+        <p>Cache-cache en Perche</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceinter/podcasts/la-semaine-de-campagne-de-francois-rollin/la-semaine-de-campagne-de-francois-rollin-du-vendredi-18-decembre-2026-4182874">France Inter</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/b66e4080-2221-4df9-9205-35e13f450bdd/300x300" alt="Cache-cache en Perche" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceinter/podcasts/la-semaine-de-campagne-de-francois-rollin/la-semaine-de-campagne-de-francois-rollin-du-vendredi-18-decembre-2026-4182874</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26803-18.12.2026-ITEMA_24798393-2026F22864S0352-NET_MFI_B22FD678-659C-4EA5-BA3E-27E2D1EE457C-27-24515cfec7f9521ce07ef62af52f660f.m4a" length="7649452" type="audio/mp4"/>
+      <pubDate>Fri, 18 Dec 2026 15:49:00 +0000</pubDate>
+      <itunes:author>France Inter</itunes:author>
+      <itunes:duration>5:15</itunes:duration>
+      <itunes:subtitle>Cache-cache en Perche</itunes:subtitle>
+      <itunes:summary>Cache-cache en Perche</itunes:summary>
+    </item>
     <item>
       <title>La semaine de campagne de François Rollin du vendredi 11 décembre 2026</title>
       <link>https://www.radiofrance.fr/franceinter/podcasts/la-semaine-de-campagne-de-francois-rollin/la-semaine-de-campagne-de-francois-rollin-du-vendredi-11-decembre-2026-3433319</link>

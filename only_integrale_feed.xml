@@ -14,8 +14,8 @@
     <atom:link href="https://datojulien.github.io/GTRSS/only_integrale_feed.xml" rel="self" type="application/rss+xml" />
     <language>fr</language>
     <copyright>Copyright RTL</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 13:27:09 GMT</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 13:27:09 GMT</pubDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:26:18 GMT</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 18:26:18 GMT</pubDate>
     <webMaster>feeds@audiomeans.fr (Audiomeans)</webMaster>
     <generator>Audiomeans (https://www.audiomeans.fr)</generator>
     <itunes:subtitle>Les Grosses Têtes</itunes:subtitle>
@@ -45,6 +45,35 @@
     <ns3:category text="Comedy" />
     <ns4:person role="host">RTL</ns4:person>
     <ns4:txt purpose="smartlink">https://audmns.com/wMVyhOC</ns4:txt>
+    <item>
+      <title>L'INTÉGRALE - Émission du vendredi 18 décembre 2026</title>
+      <guid isPermaLink="false">d604ed30-147b-4930-b65b-1c6f98d77867</guid>
+      <description>&lt;p&gt;Avec Sébastien Thoen, Melha Bedia, Philippe Geluck, Roselyne Bachelot, Booder et François Alu ! &lt;em&gt;&lt;br&gt;Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
+      <ns5:encoded>&lt;p&gt;Avec Sébastien Thoen, Melha Bedia, Philippe Geluck, Roselyne Bachelot, Booder et François Alu ! &lt;em&gt;&lt;br&gt;Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
+      <pubDate>Fri, 18 Dec 2026 17:02:00 GMT</pubDate>
+      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/d604ed30-147b-4930-b65b-1c6f98d77867.mp3?_=1797610684" length="98821700" type="audio/mpeg" />
+      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
+      <itunes:summary>Avec Sébastien Thoen, Melha Bedia, Philippe Geluck, Roselyne Bachelot, Booder et François Alu ! Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
+      <ns3:description>Avec Sébastien Thoen, Melha Bedia, Philippe Geluck, Roselyne Bachelot, Booder et François Alu ! Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
+      <itunes:author>Laurent Ruquier</itunes:author>
+      <author>Laurent Ruquier</author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:subtitle>Avec Sébastien Thoen, Melha Bedia, Philippe Geluck, Roselyne Bachelot, Booder et François Alu ! Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.
+
+Hébergé par Audiomeans. Visitez</itunes:subtitle>
+      <itunes:block>no</itunes:block>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:42:56</itunes:duration>
+      <itunes:image href="https://static.audiomeans.fr/img/episode/937419d7-93eb-4a85-8c4b-8eb11ca138d9.jpg" />
+      <ns3:image href="https://static.audiomeans.fr/img/episode/937419d7-93eb-4a85-8c4b-8eb11ca138d9.jpg" />
+      <ns4:person role="host">Laurent Ruquier</ns4:person>
+      <ns4:txt purpose="smartlink">https://audmns.com/ZYCAQyj</ns4:txt>
+      <itunes:keywords>Divertissement,Laurent Ruquier,Humour,replay intégral,Culture,Les Grosses Têtes</itunes:keywords>
+    </item>
     <item>
       <title>L'INTÉGRALE - Émission du jeudi 17 décembre 2026</title>
       <guid isPermaLink="false">88b15a39-4c33-4b8f-8216-9a607c1a073f</guid>
