@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Fri, 18 Dec 2026 22:28:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:42:58 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -3803,6 +3803,26 @@
       <itunes:duration>59:16</itunes:duration>
       <itunes:subtitle>AUDIO Histoires de forêts, épisode : Aux racines des Landes, un pin c’est tout !. Une série inédite proposée par France Culture. Écoutez Aux racines des Landes, un pin c’est tout !, et découvrez nos podcasts en ligne.</itunes:subtitle>
       <itunes:summary>AUDIO Histoires de forêts, épisode : Aux racines des Landes, un pin c’est tout !. Une série inédite proposée par France Culture. Écoutez Aux racines des Landes, un pin c’est tout !, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
+    <item>
+      <title>Ce jour-là, l’esclavage est aboli : épisode du podcast Cinq jours où le monde a basculé | France Culture</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/ce-jour-la-l-esclavage-est-aboli-2577990</link>
+      <description>AUDIO Cinq jours où le monde a basculé, épisode : Ce jour-là, l’esclavage est aboli. Une série inédite proposée par France Culture. Écoutez Ce jour-là, l’esclavage est aboli, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO Cinq jours où le monde a basculé, épisode : Ce jour-là, l’esclavage est aboli. Une série inédite proposée par France Culture. Écoutez Ce jour-là, l’esclavage est aboli, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/ce-jour-la-l-esclavage-est-aboli-2577990">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/111e2999-094a-48e1-ac73-73acaa6ab508/300x300" alt="Ce jour-là, l’esclavage est aboli : épisode du podcast Cinq jours où le monde a basculé | France Culture" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/ce-jour-la-l-esclavage-est-aboli-2577990</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-19.12.2026-ITEMA_24799266-2022C36128S0188-NET_MFC_B0EBED10-0C86-410D-9C77-E65E9FBF81E3-25-ad655ec8b3548148d4b9f1451cabc1df.m4a" length="85100568" type="audio/mp4"/>
+      <pubDate>Thu, 07 Jul 2022 07:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>58:37</itunes:duration>
+      <itunes:subtitle>AUDIO Cinq jours où le monde a basculé, épisode : Ce jour-là, l’esclavage est aboli. Une série inédite proposée par France Culture. Écoutez Ce jour-là, l’esclavage est aboli, et découvrez nos podcasts en ligne.</itunes:subtitle>
+      <itunes:summary>AUDIO Cinq jours où le monde a basculé, épisode : Ce jour-là, l’esclavage est aboli. Une série inédite proposée par France Culture. Écoutez Ce jour-là, l’esclavage est aboli, et découvrez nos podcasts en ligne.</itunes:summary>
     </item>
     <item>
       <title>Ukraine 1917-1921, une indépendance confisquée : épisode du podcast Histoire de l'Ukraine | France Culture</title>

@@ -14,8 +14,8 @@
     <atom:link href="https://datojulien.github.io/GTRSS/only_remaining_feed.xml" rel="self" type="application/rss+xml" />
     <language>fr</language>
     <copyright>Copyright RTL</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 22:28:37 GMT</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 22:28:37 GMT</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:43:37 GMT</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 01:43:37 GMT</pubDate>
     <webMaster>feeds@audiomeans.fr (Audiomeans)</webMaster>
     <generator>Audiomeans (https://www.audiomeans.fr)</generator>
     <itunes:subtitle>Les Grosses Têtes</itunes:subtitle>
@@ -45,6 +45,35 @@
     <ns3:category text="Comedy" />
     <ns4:person role="host">RTL</ns4:person>
     <ns4:txt purpose="smartlink">https://audmns.com/wMVyhOC</ns4:txt>
+    <item>
+      <title>LE MEILLEUR DE BOUVARD - Les blagues de serveur de Pierre Bellemare et Vincent Perrot</title>
+      <guid isPermaLink="false">f3b85179-6ae3-485a-92d8-2231f111f161</guid>
+      <description>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, des clients forts mécontents demandent des comptes à leur serveur... deux blagues  signées Pierre Bellemare et Vincent Perrot ! &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
+      <ns5:encoded>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, des clients forts mécontents demandent des comptes à leur serveur... deux blagues  signées Pierre Bellemare et Vincent Perrot ! &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
+      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/f3b85179-6ae3-485a-92d8-2231f111f161.mp3?_=1796995348" length="1252554" type="audio/mpeg" />
+      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
+      <itunes:summary>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, des clients forts mécontents demandent des comptes à leur serveur... deux blagues  signées Pierre Bellemare et Vincent Perrot !
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
+      <ns3:description>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, des clients forts mécontents demandent des comptes à leur serveur... deux blagues  signées Pierre Bellemare et Vincent Perrot !
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
+      <itunes:author>Laurent Ruquier</itunes:author>
+      <author>Laurent Ruquier</author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:subtitle>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, des clients forts mécontents demandent des comptes à leur serveur... deux blagues  signées Pierre Bellemare et Vincent Perrot !
+
+H...</itunes:subtitle>
+      <itunes:block>no</itunes:block>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:18</itunes:duration>
+      <itunes:image href="https://static.audiomeans.fr/img/episode/ca06f749-30bb-48aa-9ef0-fed2bbbd57a8.jpg" />
+      <ns3:image href="https://static.audiomeans.fr/img/episode/ca06f749-30bb-48aa-9ef0-fed2bbbd57a8.jpg" />
+      <ns4:person role="host">Laurent Ruquier</ns4:person>
+      <ns4:txt purpose="smartlink">https://audmns.com/GVoiwCC</ns4:txt>
+      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
+    </item>
     <item>
       <title>LES IMMANQUABLES - Le meilleur de l'émission du 18 décembre 2026</title>
       <guid isPermaLink="false">89695422-6e12-40d9-815f-dd41d965fd5f</guid>
