@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:22:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:03:50 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -2763,6 +2763,26 @@
       <itunes:duration>59:00</itunes:duration>
       <itunes:subtitle>AUDIO Fou d'histoire, épisode : Jakuta Alikavazovic, une voix pour les fantômes de l'exil. Une série inédite proposée par France Culture. Écoutez Jakuta Alikavazovic, une voix pour les fantômes de l'exil, et découvrez nos podcasts en ligne.</itunes:subtitle>
       <itunes:summary>AUDIO Fou d'histoire, épisode : Jakuta Alikavazovic, une voix pour les fantômes de l'exil. Une série inédite proposée par France Culture. Écoutez Jakuta Alikavazovic, une voix pour les fantômes de l'exil, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
+    <item>
+      <title>La bûche de Noël, du rondin magique au dessert crémeux : épisode du podcast Miam ! L’histoire en cuisine | France Culture</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/la-buche-de-noel-du-rondin-magique-au-dessert-cremeux-9194217</link>
+      <description>AUDIO Miam ! L’histoire en cuisine, épisode : La bûche de Noël, du rondin magique au dessert crémeux. Une série inédite proposée par France Culture. Écoutez La bûche de Noël, du rondin magique au dessert crémeux, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO Miam ! L’histoire en cuisine, épisode : La bûche de Noël, du rondin magique au dessert crémeux. Une série inédite proposée par France Culture. Écoutez La bûche de Noël, du rondin magique au dessert crémeux, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/la-buche-de-noel-du-rondin-magique-au-dessert-cremeux-9194217">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/b269ae2f-e1c7-4044-b0a0-c495f0da5aa6/300x300" alt="La bûche de Noël, du rondin magique au dessert crémeux : épisode du podcast Miam ! L’histoire en cuisine | France Culture" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/la-buche-de-noel-du-rondin-magique-au-dessert-cremeux-9194217</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-20.12.2026-ITEMA_24800601-2025C36128S0352-NET_MFC_2BDE3080-0425-48F6-B538-52237B32777A-25-bf9c2e61cf3a6560006a29b107fc1770.m4a" length="85151113" type="audio/mp4"/>
+      <pubDate>Thu, 18 Dec 2025 08:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>58:39</itunes:duration>
+      <itunes:subtitle>AUDIO Miam ! L’histoire en cuisine, épisode : La bûche de Noël, du rondin magique au dessert crémeux. Une série inédite proposée par France Culture. Écoutez La bûche de Noël, du rondin magique au dessert crémeux, et découvrez nos podcasts en ligne.</itunes:subtitle>
+      <itunes:summary>AUDIO Miam ! L’histoire en cuisine, épisode : La bûche de Noël, du rondin magique au dessert crémeux. Une série inédite proposée par France Culture. Écoutez La bûche de Noël, du rondin magique au dessert crémeux, et découvrez nos podcasts en ligne.</itunes:summary>
     </item>
     <item>
       <title>Le franquisme après Franco, histoire d'une mémoire douloureuse : épisode du podcast Franco, histoire d'un dictateur | France Culture</title>
