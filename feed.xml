@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:42:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:46:33 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -24,6 +24,26 @@
     </itunes:owner>
     <itunes:subtitle>Flux personnel généré depuis le site Radio France</itunes:subtitle>
     <itunes:summary>Un flux RSS personnel qui récupère les épisodes depuis le site web de France Culture lorsque le flux officiel n’est pas encore à jour.</itunes:summary>
+    <item>
+      <title>Magie et divination, les voies surnaturelles de l'Antiquité : épisode du podcast Abracadabra ! Histoire de la magie | France Culture</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/magie-et-divination-les-voies-surnaturelles-de-l-antiquite-6438245</link>
+      <description>AUDIO Abracadabra ! Histoire de la magie, épisode : Magie et divination, les voies surnaturelles de l'Antiquité. Une série inédite proposée par France Culture. Écoutez Magie et divination, les voies surnaturelles de l'Antiquité, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO Abracadabra ! Histoire de la magie, épisode : Magie et divination, les voies surnaturelles de l&#x27;Antiquité. Une série inédite proposée par France Culture. Écoutez Magie et divination, les voies surnaturelles de l&#x27;Antiquité, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/magie-et-divination-les-voies-surnaturelles-de-l-antiquite-6438245">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/c245a74e-7d0c-4a5c-8485-f5dbb45b6caa/300x300" alt="Magie et divination, les voies surnaturelles de l&#x27;Antiquité : épisode du podcast Abracadabra ! Histoire de la magie | France Culture" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/magie-et-divination-les-voies-surnaturelles-de-l-antiquite-6438245</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-21.12.2026-ITEMA_24801651-2026C36128S0355-NET_MFC_30831669-466B-47D1-83AB-297E9BEF0292-25-689c9af99a32df219b90c98ff9ddd70b.m4a" length="85130683" type="audio/mp4"/>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>58:39</itunes:duration>
+      <itunes:subtitle>AUDIO Abracadabra ! Histoire de la magie, épisode : Magie et divination, les voies surnaturelles de l'Antiquité. Une série inédite proposée par France Culture. Écoutez Magie et divination, les voies surnaturelles de l'Antiquité, et découvrez nos podcasts </itunes:subtitle>
+      <itunes:summary>AUDIO Abracadabra ! Histoire de la magie, épisode : Magie et divination, les voies surnaturelles de l'Antiquité. Une série inédite proposée par France Culture. Écoutez Magie et divination, les voies surnaturelles de l'Antiquité, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
     <item>
       <title>Déchets nucléaires, une histoire radioactive : épisode du podcast Ordure ! Histoire de déchets | France Culture</title>
       <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/dechets-nucleaires-une-histoire-radioactive-2318400</link>
