@@ -14,8 +14,8 @@
     <atom:link href="https://datojulien.github.io/GTRSS/only_remaining_feed.xml" rel="self" type="application/rss+xml" />
     <language>fr</language>
     <copyright>Copyright RTL</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 16:50:51 GMT</lastBuildDate>
-    <pubDate>Tue, 22 Dec 2026 16:50:51 GMT</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:00:44 GMT</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 22:00:44 GMT</pubDate>
     <webMaster>feeds@audiomeans.fr (Audiomeans)</webMaster>
     <generator>Audiomeans (https://www.audiomeans.fr)</generator>
     <itunes:subtitle>Les Grosses Têtes</itunes:subtitle>
@@ -2493,35 +2493,6 @@ Tous les jours, en po...</itunes:subtitle>
       <ns3:image href="https://static.audiomeans.fr/img/episode/fda50227-7128-4549-bc11-c6030ab9aa26.jpg" />
       <ns4:person role="host">Laurent Ruquier</ns4:person>
       <ns4:txt purpose="smartlink">https://audmns.com/HooMdsx</ns4:txt>
-      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
-    </item>
-    <item>
-      <title>LE MEILLEUR DE BOUVARD - L'expérience qui tourne au malentendu... La blague de Chantal Ladesou</title>
-      <guid isPermaLink="false">f59fe50c-091f-4df9-8718-800fc6f902ae</guid>
-      <description>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans cet extrait, un curé tente une expérience pour changer de l'habituel du dimanche... Une blague signée Chantal Ladesou ! &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
-      <ns5:encoded>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans cet extrait, un curé tente une expérience pour changer de l'habituel du dimanche... Une blague signée Chantal Ladesou ! &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
-      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
-      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/f59fe50c-091f-4df9-8718-800fc6f902ae.mp3?_=1796835939" length="1047402" type="audio/mpeg" />
-      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
-      <itunes:summary>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans cet extrait, un curé tente une expérience pour changer de l'habituel du dimanche... Une blague signée Chantal Ladesou !
-
-Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
-      <ns3:description>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans cet extrait, un curé tente une expérience pour changer de l'habituel du dimanche... Une blague signée Chantal Ladesou !
-
-Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
-      <itunes:author>Laurent Ruquier</itunes:author>
-      <author>Laurent Ruquier</author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:subtitle>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans cet extrait, un curé tente une expérience pour changer de l'habituel du dimanche... Une blague signée Chantal Ladesou !
-
-Hébergé par Audiomean...</itunes:subtitle>
-      <itunes:block>no</itunes:block>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>01:05</itunes:duration>
-      <itunes:image href="https://static.audiomeans.fr/img/episode/64a2ce79-5acf-4307-8873-414940286ee9.jpg" />
-      <ns3:image href="https://static.audiomeans.fr/img/episode/64a2ce79-5acf-4307-8873-414940286ee9.jpg" />
-      <ns4:person role="host">Laurent Ruquier</ns4:person>
-      <ns4:txt purpose="smartlink">https://audmns.com/OHjcomn</ns4:txt>
       <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
     </item>
     <item>
