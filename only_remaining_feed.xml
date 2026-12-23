@@ -14,8 +14,8 @@
     <atom:link href="https://datojulien.github.io/GTRSS/only_remaining_feed.xml" rel="self" type="application/rss+xml" />
     <language>fr</language>
     <copyright>Copyright RTL</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 02:25:25 GMT</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 02:25:25 GMT</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:10:45 GMT</lastBuildDate>
+    <pubDate>Wed, 23 Dec 2026 09:10:45 GMT</pubDate>
     <webMaster>feeds@audiomeans.fr (Audiomeans)</webMaster>
     <generator>Audiomeans (https://www.audiomeans.fr)</generator>
     <itunes:subtitle>Les Grosses Têtes</itunes:subtitle>
@@ -45,6 +45,35 @@
     <ns3:category text="Comedy" />
     <ns4:person role="host">RTL</ns4:person>
     <ns4:txt purpose="smartlink">https://audmns.com/wMVyhOC</ns4:txt>
+    <item>
+      <title>PÉPITE - Un nom de famille fait perdre 300 euros à l'émission</title>
+      <guid isPermaLink="false">4bf4a2f4-3b80-4802-b4a9-fbabbbcb690d</guid>
+      <description>&lt;p&gt;Il arrive que les "Grosses Têtes" ne prennent pas leurs noms pour la réalité. C'est arrivé dans l'émission de mercredi 2 septembre 2026 avec une question sur le nom de famille le plus donné en France mais qui n'est pas un prénom !&amp;nbsp;&lt;br&gt;&lt;br&gt;A l'occasion des fêtes, l'équipe des "Grosses Têtes" vous proposent de revivre les meilleures moments de l'année 2026 dans l'émission.&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
+      <ns5:encoded>&lt;p&gt;Il arrive que les "Grosses Têtes" ne prennent pas leurs noms pour la réalité. C'est arrivé dans l'émission de mercredi 2 septembre 2026 avec une question sur le nom de famille le plus donné en France mais qui n'est pas un prénom !&amp;nbsp;&lt;br&gt;&lt;br&gt;A l'occasion des fêtes, l'équipe des "Grosses Têtes" vous proposent de revivre les meilleures moments de l'année 2026 dans l'émission.&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
+      <pubDate>Wed, 23 Dec 2026 05:00:00 GMT</pubDate>
+      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/4bf4a2f4-3b80-4802-b4a9-fbabbbcb690d.mp3?_=1797964981" length="6220489" type="audio/mpeg" />
+      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
+      <itunes:summary>Il arrive que les "Grosses Têtes" ne prennent pas leurs noms pour la réalité. C'est arrivé dans l'émission de mercredi 2 septembre 2026 avec une question sur le nom de famille le plus donné en France mais qui n'est pas un prénom ! A l'occasion des fêtes, l'équipe des "Grosses Têtes" vous proposent de revivre les meilleures moments de l'année 2026 dans l'émission.
+Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
+      <ns3:description>Il arrive que les "Grosses Têtes" ne prennent pas leurs noms pour la réalité. C'est arrivé dans l'émission de mercredi 2 septembre 2026 avec une question sur le nom de famille le plus donné en France mais qui n'est pas un prénom ! A l'occasion des fêtes, l'équipe des "Grosses Têtes" vous proposent de revivre les meilleures moments de l'année 2026 dans l'émission.
+Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
+      <itunes:author>Laurent Ruquier</itunes:author>
+      <author>Laurent Ruquier</author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:subtitle>Il arrive que les "Grosses Têtes" ne prennent pas leurs noms pour la réalité. C'est arrivé dans l'émission de mercredi 2 septembre 2026 avec une question sur le nom de famille le plus donné en France mais qui n'est pas un prénom ! A l'occasion des f...</itunes:subtitle>
+      <itunes:block>no</itunes:block>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>06:28</itunes:duration>
+      <itunes:image href="https://static.audiomeans.fr/img/episode/86aedbca-fbf4-4cc6-aca8-2c7c8e89a381.jpg" />
+      <ns3:image href="https://static.audiomeans.fr/img/episode/86aedbca-fbf4-4cc6-aca8-2c7c8e89a381.jpg" />
+      <ns4:person role="host">Laurent Ruquier</ns4:person>
+      <ns4:txt purpose="smartlink">https://audmns.com/CnstVQj</ns4:txt>
+      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
+    </item>
     <item>
       <title>LE MEILLEUR DE BOUVARD - Les blagues de drague des Grosses Têtes !</title>
       <guid isPermaLink="false">4fe4ec8c-bf29-4a8b-8fff-a537500f4d76</guid>
@@ -2460,36 +2489,6 @@ Hébergé par Audiomeans. Visitez audiomeans.fr/...</itunes:subtitle>
       <ns3:image href="https://static.audiomeans.fr/img/episode/3554eed3-1ab4-4e3a-84ca-b0f16175677f.jpg" />
       <ns4:person role="host">Laurent Ruquier</ns4:person>
       <ns4:txt purpose="smartlink">https://audmns.com/aMHtMEg</ns4:txt>
-      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
-    </item>
-    <item>
-      <title>QUI QUI EXPRESS - Quel est le Premier ministre actuel du Royaume-Uni ?</title>
-      <guid isPermaLink="false">799fdcbe-0d58-4e32-bdd8-80b87a0c7ed8</guid>
-      <description>&lt;p&gt;Dans ce jeu du "Qui Qui Express", la règle est simple : à chaque personnalité ou évènement retrouvé par les Grosses Têtes, l'auditeur ou l'auditrice remporte 50 euros ! &lt;/p&gt;&lt;p&gt;&lt;em&gt;Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
-      <ns5:encoded>&lt;p&gt;Dans ce jeu du "Qui Qui Express", la règle est simple : à chaque personnalité ou évènement retrouvé par les Grosses Têtes, l'auditeur ou l'auditrice remporte 50 euros ! &lt;/p&gt;&lt;p&gt;&lt;em&gt;Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
-      <pubDate>Thu, 10 Dec 2026 16:52:00 GMT</pubDate>
-      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/799fdcbe-0d58-4e32-bdd8-80b87a0c7ed8.mp3?_=1796917081" length="8110458" type="audio/mpeg" />
-      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
-      <itunes:summary>Dans ce jeu du "Qui Qui Express", la règle est simple : à chaque personnalité ou évènement retrouvé par les Grosses Têtes, l'auditeur ou l'auditrice remporte 50 euros !
-Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.
-
-Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
-      <ns3:description>Dans ce jeu du "Qui Qui Express", la règle est simple : à chaque personnalité ou évènement retrouvé par les Grosses Têtes, l'auditeur ou l'auditrice remporte 50 euros !
-Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.
-
-Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
-      <itunes:author>Laurent Ruquier</itunes:author>
-      <author>Laurent Ruquier</author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:subtitle>Dans ce jeu du "Qui Qui Express", la règle est simple : à chaque personnalité ou évènement retrouvé par les Grosses Têtes, l'auditeur ou l'auditrice remporte 50 euros !
-Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'...</itunes:subtitle>
-      <itunes:block>no</itunes:block>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>08:26</itunes:duration>
-      <itunes:image href="https://static.audiomeans.fr/img/episode/db4ab6e5-ef1f-4e6e-a411-f6ee8898f6b9.jpg" />
-      <ns3:image href="https://static.audiomeans.fr/img/episode/db4ab6e5-ef1f-4e6e-a411-f6ee8898f6b9.jpg" />
-      <ns4:person role="host">Laurent Ruquier</ns4:person>
-      <ns4:txt purpose="smartlink">https://audmns.com/SjayVoO</ns4:txt>
       <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
     </item>
     <item>
