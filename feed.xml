@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:09:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:39:37 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -24,6 +24,26 @@
     </itunes:owner>
     <itunes:subtitle>Flux personnel généré depuis le site Radio France</itunes:subtitle>
     <itunes:summary>Un flux RSS personnel qui récupère les épisodes depuis le site web de France Culture lorsque le flux officiel n’est pas encore à jour.</itunes:summary>
+    <item>
+      <title>Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air : épisode du podcast Abracadabra ! Histoire de la magie | France Culture</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/nicolas-flamel-et-la-pierre-philosophale-il-y-a-de-l-alchimie-dans-l-air-8613726</link>
+      <description>AUDIO Abracadabra ! Histoire de la magie, épisode : Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air. Une série inédite proposée par France Culture. Écoutez Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO Abracadabra ! Histoire de la magie, épisode : Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air. Une série inédite proposée par France Culture. Écoutez Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/nicolas-flamel-et-la-pierre-philosophale-il-y-a-de-l-alchimie-dans-l-air-8613726">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/4b373977-c2af-4848-9c44-2be231f80ef3/300x300" alt="Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air : épisode du podcast Abracadabra ! Histoire de la magie | France Culture" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/nicolas-flamel-et-la-pierre-philosophale-il-y-a-de-l-alchimie-dans-l-air-8613726</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-23.12.2026-ITEMA_24804632-2026C36128S0357-NET_MFC_8670A778-0BD2-49F6-A5F3-98B4C0D96D62-25-06d2e3a55802cbd99e99d0c9835ced7c.m4a" length="85139435" type="audio/mp4"/>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>58:39</itunes:duration>
+      <itunes:subtitle>AUDIO Abracadabra ! Histoire de la magie, épisode : Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air. Une série inédite proposée par France Culture. Écoutez Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air</itunes:subtitle>
+      <itunes:summary>AUDIO Abracadabra ! Histoire de la magie, épisode : Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air. Une série inédite proposée par France Culture. Écoutez Nicolas Flamel et la pierre philosophale, il y a de l’alchimie dans l’air, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
     <item>
       <title>Anges et démons, magie rituelle au Moyen Âge : épisode du podcast Abracadabra ! Histoire de la magie | France Culture</title>
       <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/anges-et-demons-magie-rituelle-au-moyen-age-1124330</link>
