@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/roselyne-bachelot-feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:55:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:32:49 +0000</lastBuildDate>
     <itunes:author>France Musique</itunes:author>
     <itunes:category text="Music"/>
     <itunes:explicit>no</itunes:explicit>
@@ -24,6 +24,26 @@
     </itunes:owner>
     <itunes:subtitle>Flux personnel généré depuis le site Radio France</itunes:subtitle>
     <itunes:summary>Un flux RSS personnel qui récupère les épisodes depuis le site web de France Musique lorsque le flux officiel n’est pas encore à jour.</itunes:summary>
+    <item>
+      <title>Les premiers Noëls de Roselyne Bachelot</title>
+      <link>https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/les-premiers-noels-de-roselyne-bachelot-4407429</link>
+      <description>De "J'ai du bon tabac" à la "Rhapsodie hongroise n°2 de Liszt" par György Cziffra, Roselyne Bachelot se remémore les premières mélodies qui ont marqué son enfance et lui ont ouvert les portes du monde magique de la musique.</description>
+      <content:encoded><![CDATA[
+        <p>De &quot;J&#x27;ai du bon tabac&quot; à la &quot;Rhapsodie hongroise n°2 de Liszt&quot; par György Cziffra, Roselyne Bachelot se remémore les premières mélodies qui ont marqué son enfance et lui ont ouvert les portes du monde magique de la musique.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/les-premiers-noels-de-roselyne-bachelot-4407429">France Musique</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/218c3151-7b8b-4589-adf1-3e2c2fe615bd/300x300" alt="Les premiers Noëls de Roselyne Bachelot" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/les-premiers-noels-de-roselyne-bachelot-4407429</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26865-24.12.2026-ITEMA_24806016-2026M26307S0358-NET_MFM_CC62EFCD-CC31-4847-B822-DF5A93A91FEA-25-e52be589eb411a63493440091805ac13.m4a" length="13756014" type="audio/mp4"/>
+      <pubDate>Thu, 24 Dec 2026 07:45:00 +0000</pubDate>
+      <itunes:author>France Musique</itunes:author>
+      <itunes:duration>9:28</itunes:duration>
+      <itunes:subtitle>De "J'ai du bon tabac" à la "Rhapsodie hongroise n°2 de Liszt" par György Cziffra, Roselyne Bachelot se remémore les premières mélodies qui ont marqué son enfance et lui ont ouvert les portes du monde magique de la musique.</itunes:subtitle>
+      <itunes:summary>De "J'ai du bon tabac" à la "Rhapsodie hongroise n°2 de Liszt" par György Cziffra, Roselyne Bachelot se remémore les premières mélodies qui ont marqué son enfance et lui ont ouvert les portes du monde magique de la musique.</itunes:summary>
+    </item>
     <item>
       <title>Da Ponte, le librettiste derrière les plus grands opéras de Mozart</title>
       <link>https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/da-ponte-le-librettiste-derriere-les-plus-grands-operas-de-mozart-3301730</link>
