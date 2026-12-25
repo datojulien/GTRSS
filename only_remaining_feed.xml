@@ -14,8 +14,8 @@
     <atom:link href="https://datojulien.github.io/GTRSS/only_remaining_feed.xml" rel="self" type="application/rss+xml" />
     <language>fr</language>
     <copyright>Copyright RTL</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 21:37:42 GMT</lastBuildDate>
-    <pubDate>Thu, 24 Dec 2026 21:37:42 GMT</pubDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:54:15 GMT</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 01:54:15 GMT</pubDate>
     <webMaster>feeds@audiomeans.fr (Audiomeans)</webMaster>
     <generator>Audiomeans (https://www.audiomeans.fr)</generator>
     <itunes:subtitle>Les Grosses Têtes</itunes:subtitle>
@@ -45,6 +45,35 @@
     <ns3:category text="Comedy" />
     <ns4:person role="host">RTL</ns4:person>
     <ns4:txt purpose="smartlink">https://audmns.com/wMVyhOC</ns4:txt>
+    <item>
+      <title>LE MEILLEUR DE BOUVARD - Aux portes du paradis... La blague de Philippe Chevallier</title>
+      <guid isPermaLink="false">034c9211-2d12-44a0-a734-36fdacab0c93</guid>
+      <description>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, deux hommes racontent leur mort à Saint-Pierre en espérant entrer aux paradis... Une blague signée Philippe Chevallier !&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
+      <ns5:encoded>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, deux hommes racontent leur mort à Saint-Pierre en espérant entrer aux paradis... Une blague signée Philippe Chevallier !&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
+      <pubDate>Fri, 25 Dec 2026 01:00:00 GMT</pubDate>
+      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/034c9211-2d12-44a0-a734-36fdacab0c93.mp3?_=1797610466" length="1713128" type="audio/mpeg" />
+      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
+      <itunes:summary>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, deux hommes racontent leur mort à Saint-Pierre en espérant entrer aux paradis... Une blague signée Philippe Chevallier !
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
+      <ns3:description>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, deux hommes racontent leur mort à Saint-Pierre en espérant entrer aux paradis... Une blague signée Philippe Chevallier !
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
+      <itunes:author>Laurent Ruquier</itunes:author>
+      <author>Laurent Ruquier</author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:subtitle>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, deux hommes racontent leur mort à Saint-Pierre en espérant entrer aux paradis... Une blague signée Philippe Chevallier !
+
+Hébergé p...</itunes:subtitle>
+      <itunes:block>no</itunes:block>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:46</itunes:duration>
+      <itunes:image href="https://static.audiomeans.fr/img/episode/a97f1868-231f-44f8-8139-a08000720dd4.jpg" />
+      <ns3:image href="https://static.audiomeans.fr/img/episode/a97f1868-231f-44f8-8139-a08000720dd4.jpg" />
+      <ns4:person role="host">Laurent Ruquier</ns4:person>
+      <ns4:txt purpose="smartlink">https://audmns.com/qPJddSE</ns4:txt>
+      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
+    </item>
     <item>
       <title>LE MEILLEUR DE RUQUIER - Les blagues de Noël des Grosses Têtes !</title>
       <guid isPermaLink="false">fa321d37-035a-417e-8b86-68b4cdace4e8</guid>
@@ -2465,35 +2494,6 @@ Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pou
       <ns3:image href="https://static.audiomeans.fr/img/episode/e4c272ca-7fcd-4e06-9c9c-d3512719e797.jpg" />
       <ns4:person role="host">Laurent Ruquier</ns4:person>
       <ns4:txt purpose="smartlink">https://audmns.com/idvPdBS</ns4:txt>
-      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
-    </item>
-    <item>
-      <title>LE MEILLEUR DE RUQUIER - Un curé à l'écoute de son paroissien... L'histoire drôle de Gérard Jugnot</title>
-      <guid isPermaLink="false">d01e0d42-4fc5-4ae1-a81b-9c44821edcab</guid>
-      <description>&lt;p&gt;Un paroissien qui confesse ses performances sexuelles auprès de son curé, un jeune homme qui discute de sa nouvelle partenaire auprès de son ami et un taxi qui grille les feux rouges... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses Têtes de Laurent Ruquier.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Tous les jours, en podcast, retrouvez une compilation des meilleures blagues de vos Grosses Têtes préférées. &lt;/em&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
-      <ns5:encoded>&lt;p&gt;Un paroissien qui confesse ses performances sexuelles auprès de son curé, un jeune homme qui discute de sa nouvelle partenaire auprès de son ami et un taxi qui grille les feux rouges... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses Têtes de Laurent Ruquier.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Tous les jours, en podcast, retrouvez une compilation des meilleures blagues de vos Grosses Têtes préférées. &lt;/em&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
-      <pubDate>Fri, 11 Dec 2026 10:00:00 GMT</pubDate>
-      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/d01e0d42-4fc5-4ae1-a81b-9c44821edcab.mp3?_=1796676506" length="2037490" type="audio/mpeg" />
-      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
-      <itunes:summary>Un paroissien qui confesse ses performances sexuelles auprès de son curé, un jeune homme qui discute de sa nouvelle partenaire auprès de son ami et un taxi qui grille les feux rouges... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses Têtes de Laurent Ruquier.
-Tous les jours, en podcast, retrouvez une compilation des meilleures blagues de vos Grosses Têtes préférées.
-
-Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
-      <ns3:description>Un paroissien qui confesse ses performances sexuelles auprès de son curé, un jeune homme qui discute de sa nouvelle partenaire auprès de son ami et un taxi qui grille les feux rouges... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses Têtes de Laurent Ruquier.
-Tous les jours, en podcast, retrouvez une compilation des meilleures blagues de vos Grosses Têtes préférées.
-
-Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
-      <itunes:author>Laurent Ruquier</itunes:author>
-      <author>Laurent Ruquier</author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:subtitle>Un paroissien qui confesse ses performances sexuelles auprès de son curé, un jeune homme qui discute de sa nouvelle partenaire auprès de son ami et un taxi qui grille les feux rouges... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses T...</itunes:subtitle>
-      <itunes:block>no</itunes:block>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>02:07</itunes:duration>
-      <itunes:image href="https://static.audiomeans.fr/img/episode/d5c972b0-2d82-4503-9146-e914337c2d49.jpg" />
-      <ns3:image href="https://static.audiomeans.fr/img/episode/d5c972b0-2d82-4503-9146-e914337c2d49.jpg" />
-      <ns4:person role="host">Laurent Ruquier</ns4:person>
-      <ns4:txt purpose="smartlink">https://audmns.com/AVjPVwr</ns4:txt>
       <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
     </item>
     <item>
