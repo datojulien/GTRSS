@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:38:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:49:25 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -2863,6 +2863,26 @@
       <itunes:duration>58:39</itunes:duration>
       <itunes:subtitle>AUDIO Miam ! L’histoire en cuisine, épisode : La bûche de Noël, du rondin magique au dessert crémeux. Une série inédite proposée par France Culture. Écoutez La bûche de Noël, du rondin magique au dessert crémeux, et découvrez nos podcasts en ligne.</itunes:subtitle>
       <itunes:summary>AUDIO Miam ! L’histoire en cuisine, épisode : La bûche de Noël, du rondin magique au dessert crémeux. Une série inédite proposée par France Culture. Écoutez La bûche de Noël, du rondin magique au dessert crémeux, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
+    <item>
+      <title>Passion Jane Austen, la Régence anglaise sous les projecteurs : épisode du podcast Jane Austen en son temps | France Culture</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/passion-jane-austen-la-regence-anglaise-sous-les-projecteurs-4897714</link>
+      <description>AUDIO Jane Austen en son temps, épisode : Passion Jane Austen, la Régence anglaise sous les projecteurs. Une série inédite proposée par France Culture. Écoutez Passion Jane Austen, la Régence anglaise sous les projecteurs, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO Jane Austen en son temps, épisode : Passion Jane Austen, la Régence anglaise sous les projecteurs. Une série inédite proposée par France Culture. Écoutez Passion Jane Austen, la Régence anglaise sous les projecteurs, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/passion-jane-austen-la-regence-anglaise-sous-les-projecteurs-4897714">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/a818e604-f931-4969-9051-ad0fad7d537b/300x300" alt="Passion Jane Austen, la Régence anglaise sous les projecteurs : épisode du podcast Jane Austen en son temps | France Culture" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/passion-jane-austen-la-regence-anglaise-sous-les-projecteurs-4897714</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-26.12.2026-ITEMA_24808323-2025C36128S0331-NET_MFC_29F47992-1718-49C4-B1B6-B6121E13B692-25-9bcddf0d6b4c3b79fc25c44f94116eab.m4a" length="84619129" type="audio/mp4"/>
+      <pubDate>Thu, 27 Nov 2025 08:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>58:17</itunes:duration>
+      <itunes:subtitle>AUDIO Jane Austen en son temps, épisode : Passion Jane Austen, la Régence anglaise sous les projecteurs. Une série inédite proposée par France Culture. Écoutez Passion Jane Austen, la Régence anglaise sous les projecteurs, et découvrez nos podcasts en lig</itunes:subtitle>
+      <itunes:summary>AUDIO Jane Austen en son temps, épisode : Passion Jane Austen, la Régence anglaise sous les projecteurs. Une série inédite proposée par France Culture. Écoutez Passion Jane Austen, la Régence anglaise sous les projecteurs, et découvrez nos podcasts en ligne.</itunes:summary>
     </item>
     <item>
       <title>Le franquisme après Franco, histoire d'une mémoire douloureuse : épisode du podcast Franco, histoire d'un dictateur | France Culture</title>
