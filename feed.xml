@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Sat, 26 Dec 2026 19:44:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:06:58 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -3243,6 +3243,26 @@
       <itunes:duration>58:32</itunes:duration>
       <itunes:subtitle>AUDIO Fou d'histoire, épisode : Anne Berest, écrivaine : "La vie a beaucoup plus d'imagination que moi". Une série inédite proposée par France Culture. Écoutez Anne Berest, écrivaine : "La vie a beaucoup plus d'imagination que moi", et découvrez nos podca</itunes:subtitle>
       <itunes:summary>AUDIO Fou d'histoire, épisode : Anne Berest, écrivaine : "La vie a beaucoup plus d'imagination que moi". Une série inédite proposée par France Culture. Écoutez Anne Berest, écrivaine : "La vie a beaucoup plus d'imagination que moi", et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
+    <item>
+      <title>Suivre l’étoile polaire, histoires d’expéditions arctiques : épisode du podcast Terres de glace, histoires d’explorations polaires | France Culture</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/suivre-l-etoile-polaire-histoires-d-expeditions-arctiques-3524969</link>
+      <description>AUDIO Terres de glace, histoires d’explorations polaires, épisode : Suivre l’étoile polaire, histoires d’expéditions arctiques. Une série inédite proposée par France Culture. Écoutez Suivre l’étoile polaire, histoires d’expéditions arctiques, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO Terres de glace, histoires d’explorations polaires, épisode : Suivre l’étoile polaire, histoires d’expéditions arctiques. Une série inédite proposée par France Culture. Écoutez Suivre l’étoile polaire, histoires d’expéditions arctiques, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/suivre-l-etoile-polaire-histoires-d-expeditions-arctiques-3524969">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/7b912b53-ab17-4934-9579-710635f03dc7/300x300" alt="Suivre l’étoile polaire, histoires d’expéditions arctiques : épisode du podcast Terres de glace, histoires d’explorations polaires | France Culture" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/suivre-l-etoile-polaire-histoires-d-expeditions-arctiques-3524969</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26625-27.12.2026-ITEMA_24809106-2024C36128S0318-NET_MFC_93922404-3008-42A4-AD71-BA3D41A2D9BF-25-c3cf2074af77327a595145dac28bb019.m4a" length="84936609" type="audio/mp4"/>
+      <pubDate>Wed, 13 Nov 2024 08:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>58:30</itunes:duration>
+      <itunes:subtitle>AUDIO Terres de glace, histoires d’explorations polaires, épisode : Suivre l’étoile polaire, histoires d’expéditions arctiques. Une série inédite proposée par France Culture. Écoutez Suivre l’étoile polaire, histoires d’expéditions arctiques, et découvrez</itunes:subtitle>
+      <itunes:summary>AUDIO Terres de glace, histoires d’explorations polaires, épisode : Suivre l’étoile polaire, histoires d’expéditions arctiques. Une série inédite proposée par France Culture. Écoutez Suivre l’étoile polaire, histoires d’expéditions arctiques, et découvrez nos podcasts en ligne.</itunes:summary>
     </item>
     <item>
       <title>Afghanistan, une histoire des droits des femmes</title>
