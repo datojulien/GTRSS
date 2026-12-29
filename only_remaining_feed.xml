@@ -14,8 +14,8 @@
     <atom:link href="https://datojulien.github.io/GTRSS/only_remaining_feed.xml" rel="self" type="application/rss+xml" />
     <language>fr</language>
     <copyright>Copyright RTL</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 19:05:46 GMT</lastBuildDate>
-    <pubDate>Mon, 28 Dec 2026 19:05:46 GMT</pubDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:26:52 GMT</lastBuildDate>
+    <pubDate>Tue, 29 Dec 2026 02:26:52 GMT</pubDate>
     <webMaster>feeds@audiomeans.fr (Audiomeans)</webMaster>
     <generator>Audiomeans (https://www.audiomeans.fr)</generator>
     <itunes:subtitle>Les Grosses Têtes</itunes:subtitle>
@@ -45,6 +45,33 @@
     <ns3:category text="Comedy" />
     <ns4:person role="host">RTL</ns4:person>
     <ns4:txt purpose="smartlink">https://audmns.com/wMVyhOC</ns4:txt>
+    <item>
+      <title>LE MEILLEUR DE BOUVARD - Une femme qui profite de ses vacances... La blague de jacques Balutin</title>
+      <guid isPermaLink="false">9ddb07f2-2855-4751-a68b-e810359ab79d</guid>
+      <description>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, une femme passant ses vances au &lt;em&gt;Club Med &lt;/em&gt;rencontre un somptueux partenaire qui ne veut pas dévoiler son prénom... Une blague signée Jacques Balutin ! &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
+      <ns5:encoded>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, une femme passant ses vances au &lt;em&gt;Club Med &lt;/em&gt;rencontre un somptueux partenaire qui ne veut pas dévoiler son prénom... Une blague signée Jacques Balutin ! &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
+      <pubDate>Tue, 29 Dec 2026 01:00:00 GMT</pubDate>
+      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/9ddb07f2-2855-4751-a68b-e810359ab79d.mp3?_=1797610821" length="1286880" type="audio/mpeg" />
+      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
+      <itunes:summary>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, une femme passant ses vances au Club Med rencontre un somptueux partenaire qui ne veut pas dévoiler son prénom... Une blague signée Jacques Balutin !
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
+      <ns3:description>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, une femme passant ses vances au Club Med rencontre un somptueux partenaire qui ne veut pas dévoiler son prénom... Une blague signée Jacques Balutin !
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
+      <itunes:author>Laurent Ruquier</itunes:author>
+      <author>Laurent Ruquier</author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:subtitle>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, une femme passant ses vances au Club Med rencontre un somptueux partenaire qui ne veut pas dévoiler son prénom... Une blague signée Ja...</itunes:subtitle>
+      <itunes:block>no</itunes:block>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:20</itunes:duration>
+      <itunes:image href="https://static.audiomeans.fr/img/episode/f98becd8-a034-4405-a9e2-b210fa64c440.jpg" />
+      <ns3:image href="https://static.audiomeans.fr/img/episode/f98becd8-a034-4405-a9e2-b210fa64c440.jpg" />
+      <ns4:person role="host">Laurent Ruquier</ns4:person>
+      <ns4:txt purpose="smartlink">https://audmns.com/TaTvMzV</ns4:txt>
+      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
+    </item>
     <item>
       <title>LE MEILLEUR DE RUQUIER - Un fou de rock'n'roll qui rencontre l'âme sœur... La blague de Jean-Jacques Peroni</title>
       <guid isPermaLink="false">2fb7a47c-dc98-4064-860e-ebc72e1b8078</guid>
