@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:26:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:03:41 +0000</lastBuildDate>
     <itunes:author>France Culture</itunes:author>
     <itunes:category text="History"/>
     <itunes:explicit>no</itunes:explicit>
@@ -3083,6 +3083,26 @@
       <itunes:duration>58:39</itunes:duration>
       <itunes:subtitle>AUDIO Histoires de controverses médicales, épisode : Du rejet des malades au remède miracle, controverses autour du VIH/sida. Une série inédite proposée par France Culture. Écoutez Du rejet des malades au remède miracle, controverses autour du VIH/sida, e</itunes:subtitle>
       <itunes:summary>AUDIO Histoires de controverses médicales, épisode : Du rejet des malades au remède miracle, controverses autour du VIH/sida. Une série inédite proposée par France Culture. Écoutez Du rejet des malades au remède miracle, controverses autour du VIH/sida, et découvrez nos podcasts en ligne.</itunes:summary>
+    </item>
+    <item>
+      <title>Au coin du feu, histoires de foyers médiévaux : épisode du podcast La maison, une histoire bien charpentée | France Culture</title>
+      <link>https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/au-coin-du-feu-histoires-de-foyers-medievaux-7938346</link>
+      <description>AUDIO La maison, une histoire bien charpentée, épisode : Au coin du feu, histoires de foyers médiévaux. Une série inédite proposée par France Culture. Écoutez Au coin du feu, histoires de foyers médiévaux, et découvrez nos podcasts en ligne.</description>
+      <content:encoded><![CDATA[
+        <p>AUDIO La maison, une histoire bien charpentée, épisode : Au coin du feu, histoires de foyers médiévaux. Une série inédite proposée par France Culture. Écoutez Au coin du feu, histoires de foyers médiévaux, et découvrez nos podcasts en ligne.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/au-coin-du-feu-histoires-de-foyers-medievaux-7938346">France Culture</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/297e628d-5865-43d7-95a8-12ddb2675ba2/300x300" alt="Au coin du feu, histoires de foyers médiévaux : épisode du podcast La maison, une histoire bien charpentée | France Culture" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/au-coin-du-feu-histoires-de-foyers-medievaux-7938346</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/10076-14.10.2025-ITEMA_24278297-2025C36128S0287-NET_MFC_ACCFA8E1-7043-4C37-91AB-C811A6527005-21-1a639a3f2f2d97cb435cbd00d37f1914.mp3" length="56310872" type="audio/mpeg"/>
+      <pubDate>Tue, 14 Oct 2025 07:00:00 +0000</pubDate>
+      <itunes:author>France Culture</itunes:author>
+      <itunes:duration>58:37</itunes:duration>
+      <itunes:subtitle>AUDIO La maison, une histoire bien charpentée, épisode : Au coin du feu, histoires de foyers médiévaux. Une série inédite proposée par France Culture. Écoutez Au coin du feu, histoires de foyers médiévaux, et découvrez nos podcasts en ligne.</itunes:subtitle>
+      <itunes:summary>AUDIO La maison, une histoire bien charpentée, épisode : Au coin du feu, histoires de foyers médiévaux. Une série inédite proposée par France Culture. Écoutez Au coin du feu, histoires de foyers médiévaux, et découvrez nos podcasts en ligne.</itunes:summary>
     </item>
     <item>
       <title>Maison gauloise, c’est la hutte finale ? : épisode du podcast La maison, une histoire bien charpentée | France Culture</title>
