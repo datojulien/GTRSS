@@ -14,8 +14,8 @@
     <atom:link href="https://datojulien.github.io/GTRSS/only_remaining_feed.xml" rel="self" type="application/rss+xml" />
     <language>fr</language>
     <copyright>Copyright RTL</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 00:42:09 GMT</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 00:42:09 GMT</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:28:20 GMT</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 07:28:20 GMT</pubDate>
     <webMaster>feeds@audiomeans.fr (Audiomeans)</webMaster>
     <generator>Audiomeans (https://www.audiomeans.fr)</generator>
     <itunes:subtitle>Les Grosses Têtes</itunes:subtitle>
@@ -45,6 +45,62 @@
     <ns3:category text="Comedy" />
     <ns4:person role="host">RTL</ns4:person>
     <ns4:txt purpose="smartlink">https://audmns.com/wMVyhOC</ns4:txt>
+    <item>
+      <title>PÉPITE - La crème contre les hémorroïdes d'Alexis Le Rossignol</title>
+      <guid isPermaLink="false">d651c53f-279d-4a11-9909-d7ad823f462a</guid>
+      <description>&lt;p&gt;Aux "Grosses Têtes" cette année, Alexis Le Rossignol a décidé de prendre l'émission comme un lieu de confession. Il y raconte même toute son intimité... Voici la preuve avec cette nouvelle séquence portant sur le thème des hémorroïdes...&lt;br&gt;&lt;br&gt;A l'occasion des fêtes, l'équipe des "Grosses Têtes" vous proposent de revivre les meilleures moments de l'année 2026 dans l'émission.&lt;br&gt;&lt;br&gt;&lt;em&gt;Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL !&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
+      <ns5:encoded>&lt;p&gt;Aux "Grosses Têtes" cette année, Alexis Le Rossignol a décidé de prendre l'émission comme un lieu de confession. Il y raconte même toute son intimité... Voici la preuve avec cette nouvelle séquence portant sur le thème des hémorroïdes...&lt;br&gt;&lt;br&gt;A l'occasion des fêtes, l'équipe des "Grosses Têtes" vous proposent de revivre les meilleures moments de l'année 2026 dans l'émission.&lt;br&gt;&lt;br&gt;&lt;em&gt;Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL !&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 GMT</pubDate>
+      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/d651c53f-279d-4a11-9909-d7ad823f462a.mp3?_=1798645081" length="3731550" type="audio/mpeg" />
+      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
+      <itunes:summary>Aux "Grosses Têtes" cette année, Alexis Le Rossignol a décidé de prendre l'émission comme un lieu de confession. Il y raconte même toute son intimité... Voici la preuve avec cette nouvelle séquence portant sur le thème des hémorroïdes...A l'occasion des fêtes, l'équipe des "Grosses Têtes" vous proposent de revivre les meilleures moments de l'année 2026 dans l'émission.Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL !
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
+      <ns3:description>Aux "Grosses Têtes" cette année, Alexis Le Rossignol a décidé de prendre l'émission comme un lieu de confession. Il y raconte même toute son intimité... Voici la preuve avec cette nouvelle séquence portant sur le thème des hémorroïdes...A l'occasion des fêtes, l'équipe des "Grosses Têtes" vous proposent de revivre les meilleures moments de l'année 2026 dans l'émission.Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL !
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
+      <itunes:author>Laurent Ruquier</itunes:author>
+      <author>Laurent Ruquier</author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:subtitle>Aux "Grosses Têtes" cette année, Alexis Le Rossignol a décidé de prendre l'émission comme un lieu de confession. Il y raconte même toute son intimité... Voici la preuve avec cette nouvelle séquence portant sur le thème des hémorroïdes...A l'occasion des ...</itunes:subtitle>
+      <itunes:block>no</itunes:block>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>03:53</itunes:duration>
+      <itunes:image href="https://static.audiomeans.fr/img/episode/09d89b8c-0710-4904-9575-84c5c297d597.jpg" />
+      <ns3:image href="https://static.audiomeans.fr/img/episode/09d89b8c-0710-4904-9575-84c5c297d597.jpg" />
+      <ns4:person role="host">Laurent Ruquier</ns4:person>
+      <ns4:txt purpose="smartlink">https://audmns.com/GbtjCfm</ns4:txt>
+      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
+    </item>
+    <item>
+      <title>LE MEILLEUR DE BOUVARD - Un médecin aux conseils étranges... La blague de Marianne James</title>
+      <guid isPermaLink="false">8dd4e7df-dc8d-411c-a1ff-9c87771c72fd</guid>
+      <description>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, un médecin prodigue a son voisin des conseils saugrenus pour avoir des enfants... Une blague signée Marianne James ! &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
+      <ns5:encoded>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, un médecin prodigue a son voisin des conseils saugrenus pour avoir des enfants... Une blague signée Marianne James ! &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
+      <pubDate>Thu, 31 Dec 2026 01:00:00 GMT</pubDate>
+      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/8dd4e7df-dc8d-411c-a1ff-9c87771c72fd.mp3?_=1798628714" length="1238416" type="audio/mpeg" />
+      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
+      <itunes:summary>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, un médecin prodigue a son voisin des conseils saugrenus pour avoir des enfants... Une blague signée Marianne James !
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
+      <ns3:description>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, un médecin prodigue a son voisin des conseils saugrenus pour avoir des enfants... Une blague signée Marianne James !
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
+      <itunes:author>Laurent Ruquier</itunes:author>
+      <author>Laurent Ruquier</author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:subtitle>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans ce podcast, un médecin prodigue a son voisin des conseils saugrenus pour avoir des enfants... Une blague signée Marianne James !
+
+Hébergé par ...</itunes:subtitle>
+      <itunes:block>no</itunes:block>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:17</itunes:duration>
+      <itunes:image href="https://static.audiomeans.fr/img/episode/83014d80-5bec-4d9d-8e23-6c6b767ce245.jpg" />
+      <ns3:image href="https://static.audiomeans.fr/img/episode/83014d80-5bec-4d9d-8e23-6c6b767ce245.jpg" />
+      <ns4:person role="host">Laurent Ruquier</ns4:person>
+      <ns4:txt purpose="smartlink">https://audmns.com/wATbDkx</ns4:txt>
+      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
+    </item>
     <item>
       <title>LE MEILLEUR DE RUQUIER - Quand un couple adultère ne veut pas se faire prendre... L'histoire drôle de Valérie Mairesse</title>
       <guid isPermaLink="false">922bdaf5-1af9-4e3e-86cc-8cd9910e860f</guid>
