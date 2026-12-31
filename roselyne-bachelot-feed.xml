@@ -14,7 +14,7 @@
       <link>https://datojulien.github.io/GTRSS/roselyne-bachelot-feed.xml</link>
     </image>
     <language>fr</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:28:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:47:46 +0000</lastBuildDate>
     <itunes:author>France Musique</itunes:author>
     <itunes:category text="Music"/>
     <itunes:explicit>no</itunes:explicit>
@@ -24,6 +24,26 @@
     </itunes:owner>
     <itunes:subtitle>Flux personnel généré depuis le site Radio France</itunes:subtitle>
     <itunes:summary>Un flux RSS personnel qui récupère les épisodes depuis le site web de France Musique lorsque le flux officiel n’est pas encore à jour.</itunes:summary>
+    <item>
+      <title>Les succès musico-cinématographiques du space opera</title>
+      <link>https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/les-succes-musico-cinematographiques-du-space-opera-7459447</link>
+      <description>Pendant ces fêtes de fin d'année, Roselyne Bachelot en a profité pour se rendre au cinéma. À l'affiche, deux blockbusters au succès mondial : "Dune, troisième partie" et "Avengers: Doomsday ". L'occasion de revenir sur le genre mythique du space opera, rendu célèbre en 1977 par "Star Wars".</description>
+      <content:encoded><![CDATA[
+        <p>Pendant ces fêtes de fin d&#x27;année, Roselyne Bachelot en a profité pour se rendre au cinéma. À l&#x27;affiche, deux blockbusters au succès mondial : &quot;Dune, troisième partie&quot; et &quot;Avengers: Doomsday &quot;. L&#x27;occasion de revenir sur le genre mythique du space opera, rendu célèbre en 1977 par &quot;Star Wars&quot;.</p>
+        <p><strong>Source:</strong> <a href="https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/les-succes-musico-cinematographiques-du-space-opera-7459447">France Musique</a></p>
+        
+            <p>
+              <img src="https://www.radiofrance.fr/pikapi/images/4e3783ff-937a-4e92-b4a7-195c2d39b3f1/300x300" alt="Les succès musico-cinématographiques du space opera" />
+            </p>
+            ]]></content:encoded>
+      <guid isPermaLink="true">https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/les-succes-musico-cinematographiques-du-space-opera-7459447</guid>
+      <enclosure url="https://media.radiofrance-podcast.net/podcast09/26865-31.12.2026-ITEMA_24814004-2026M26307S0365-NET_MFM_3A814F5B-4282-400B-93A9-D2E2AD2AB322-25-bff2dbb40491741fb43ee8405edff19d.m4a" length="8965791" type="audio/mp4"/>
+      <pubDate>Thu, 31 Dec 2026 07:45:00 +0000</pubDate>
+      <itunes:author>France Musique</itunes:author>
+      <itunes:duration>6:10</itunes:duration>
+      <itunes:subtitle>Pendant ces fêtes de fin d'année, Roselyne Bachelot en a profité pour se rendre au cinéma. À l'affiche, deux blockbusters au succès mondial : "Dune, troisième partie" et "Avengers: Doomsday ". L'occasion de revenir sur le genre mythique du space opera, re</itunes:subtitle>
+      <itunes:summary>Pendant ces fêtes de fin d'année, Roselyne Bachelot en a profité pour se rendre au cinéma. À l'affiche, deux blockbusters au succès mondial : "Dune, troisième partie" et "Avengers: Doomsday ". L'occasion de revenir sur le genre mythique du space opera, rendu célèbre en 1977 par "Star Wars".</itunes:summary>
+    </item>
     <item>
       <title>Les premiers Noëls de Roselyne Bachelot</title>
       <link>https://www.radiofrance.fr/francemusique/podcasts/la-chronique-de-roselyne-bachelot/les-premiers-noels-de-roselyne-bachelot-4407429</link>

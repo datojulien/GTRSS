@@ -14,8 +14,8 @@
     <atom:link href="https://datojulien.github.io/GTRSS/only_remaining_feed.xml" rel="self" type="application/rss+xml" />
     <language>fr</language>
     <copyright>Copyright RTL</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 07:28:20 GMT</lastBuildDate>
-    <pubDate>Thu, 31 Dec 2026 07:28:20 GMT</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:47:46 GMT</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 15:47:46 GMT</pubDate>
     <webMaster>feeds@audiomeans.fr (Audiomeans)</webMaster>
     <generator>Audiomeans (https://www.audiomeans.fr)</generator>
     <itunes:subtitle>Les Grosses Têtes</itunes:subtitle>
@@ -45,6 +45,35 @@
     <ns3:category text="Comedy" />
     <ns4:person role="host">RTL</ns4:person>
     <ns4:txt purpose="smartlink">https://audmns.com/wMVyhOC</ns4:txt>
+    <item>
+      <title>LE MEILLEUR DE RUQUIER - Quand le commerce porte ses fruits... L'histoire drôle de Jean-Jacques Peroni</title>
+      <guid isPermaLink="false">5aa8deda-ce3d-4652-b4cc-123e17dac9ae</guid>
+      <description>&lt;p&gt;Un marchand qui croit avoir fait un bon chiffre avant de découvrir les exploits de sa femme, un Égyptien du temps des hiéroglyphes et deux blondes dans un accident de voiture... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses Têtes de Laurent Ruquier.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Tous les jours, en podcast, retrouvez une compilation des meilleures blagues de vos Grosses Têtes préférées. &lt;/em&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
+      <ns5:encoded>&lt;p&gt;Un marchand qui croit avoir fait un bon chiffre avant de découvrir les exploits de sa femme, un Égyptien du temps des hiéroglyphes et deux blondes dans un accident de voiture... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses Têtes de Laurent Ruquier.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Tous les jours, en podcast, retrouvez une compilation des meilleures blagues de vos Grosses Têtes préférées. &lt;/em&gt;&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
+      <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
+      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/5aa8deda-ce3d-4652-b4cc-123e17dac9ae.mp3?_=1798471923" length="1316084" type="audio/mpeg" />
+      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
+      <itunes:summary>Un marchand qui croit avoir fait un bon chiffre avant de découvrir les exploits de sa femme, un Égyptien du temps des hiéroglyphes et deux blondes dans un accident de voiture... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses Têtes de Laurent Ruquier.
+Tous les jours, en podcast, retrouvez une compilation des meilleures blagues de vos Grosses Têtes préférées.
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
+      <ns3:description>Un marchand qui croit avoir fait un bon chiffre avant de découvrir les exploits de sa femme, un Égyptien du temps des hiéroglyphes et deux blondes dans un accident de voiture... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses Têtes de Laurent Ruquier.
+Tous les jours, en podcast, retrouvez une compilation des meilleures blagues de vos Grosses Têtes préférées.
+
+Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
+      <itunes:author>Laurent Ruquier</itunes:author>
+      <author>Laurent Ruquier</author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:subtitle>Un marchand qui croit avoir fait un bon chiffre avant de découvrir les exploits de sa femme, un Égyptien du temps des hiéroglyphes et deux blondes dans un accident de voiture... Écoutez dans ce podcast 3 des meilleures blagues racontées par les Grosses Têtes de ...</itunes:subtitle>
+      <itunes:block>no</itunes:block>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>01:22</itunes:duration>
+      <itunes:image href="https://static.audiomeans.fr/img/episode/5830f7a7-02d6-43fa-a0f0-7c5927678ac6.jpg" />
+      <ns3:image href="https://static.audiomeans.fr/img/episode/5830f7a7-02d6-43fa-a0f0-7c5927678ac6.jpg" />
+      <ns4:person role="host">Laurent Ruquier</ns4:person>
+      <ns4:txt purpose="smartlink">https://audmns.com/lSuIlVq</ns4:txt>
+      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
+    </item>
     <item>
       <title>PÉPITE - La crème contre les hémorroïdes d'Alexis Le Rossignol</title>
       <guid isPermaLink="false">d651c53f-279d-4a11-9909-d7ad823f462a</guid>
@@ -2413,35 +2442,6 @@ Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pou
       <ns3:image href="https://static.audiomeans.fr/img/episode/d74b4cc9-244c-4ca9-a23e-2efaf7697451.jpg" />
       <ns4:person role="host">Laurent Ruquier</ns4:person>
       <ns4:txt purpose="smartlink">https://audmns.com/eZkOCjQ</ns4:txt>
-      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
-    </item>
-    <item>
-      <title>LE MEILLEUR DE BOUVARD - Quand des juifs se cachent à l'invasion allemande... La blague de Patrick Sébastien</title>
-      <guid isPermaLink="false">496868b4-89d6-4282-be26-78e7efc18b50</guid>
-      <description>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans cet extrait, des juifs qui se préparent à l'invasion des des Allemands pendant la guerre... Une blague signée Patrick Sébastien &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
-      <ns5:encoded>&lt;p&gt;Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans cet extrait, des juifs qui se préparent à l'invasion des des Allemands pendant la guerre... Une blague signée Patrick Sébastien &lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
-      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
-      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/496868b4-89d6-4282-be26-78e7efc18b50.mp3?_=1796994905" length="1077137" type="audio/mpeg" />
-      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
-      <itunes:summary>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans cet extrait, des juifs qui se préparent à l'invasion des des Allemands pendant la guerre... Une blague signée Patrick Sébastien
-
-Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
-      <ns3:description>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans cet extrait, des juifs qui se préparent à l'invasion des des Allemands pendant la guerre... Une blague signée Patrick Sébastien
-
-Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
-      <itunes:author>Laurent Ruquier</itunes:author>
-      <author>Laurent Ruquier</author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:subtitle>Chaque jour, retrouvez une histoire drôle racontée par un sociétaire de l'époque de Philippe Bouvard. Dans cet extrait, des juifs qui se préparent à l'invasion des des Allemands pendant la guerre... Une blague signée Patrick Sébastien
-
-Hébergé par A...</itunes:subtitle>
-      <itunes:block>no</itunes:block>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>01:07</itunes:duration>
-      <itunes:image href="https://static.audiomeans.fr/img/episode/d62ca07c-fd6d-495e-a405-97819bd80463.jpg" />
-      <ns3:image href="https://static.audiomeans.fr/img/episode/d62ca07c-fd6d-495e-a405-97819bd80463.jpg" />
-      <ns4:person role="host">Laurent Ruquier</ns4:person>
-      <ns4:txt purpose="smartlink">https://audmns.com/GCGdLtI</ns4:txt>
       <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
     </item>
     <item>
