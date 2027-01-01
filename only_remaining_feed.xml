@@ -14,8 +14,8 @@
     <atom:link href="https://datojulien.github.io/GTRSS/only_remaining_feed.xml" rel="self" type="application/rss+xml" />
     <language>fr</language>
     <copyright>Copyright RTL</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 11:10:34 GMT</lastBuildDate>
-    <pubDate>Fri, 01 Jan 2027 11:10:34 GMT</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:54:14 GMT</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 18:54:14 GMT</pubDate>
     <webMaster>feeds@audiomeans.fr (Audiomeans)</webMaster>
     <generator>Audiomeans (https://www.audiomeans.fr)</generator>
     <itunes:subtitle>Les Grosses Têtes</itunes:subtitle>
@@ -2379,36 +2379,6 @@ Retrouvez tous les jours le meille...</itunes:subtitle>
       <ns3:image href="https://static.audiomeans.fr/img/episode/a18453d2-efc4-4173-9b57-d23236fbae86.jpg" />
       <ns4:person role="host">Laurent Ruquier</ns4:person>
       <ns4:txt purpose="smartlink">https://audmns.com/GDDiBEs</ns4:txt>
-      <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
-    </item>
-    <item>
-      <title>PÉPITE - Sébastien Thoen et Christophe Beaugrand taclent Valérie Mairesse</title>
-      <guid isPermaLink="false">c6de694b-e5c7-4786-9070-d7029cf2d562</guid>
-      <description>&lt;p&gt;La victime du jour s'appelle Valérie Mairesse. Les coupables ? Christophe Beaugrand et Sébastien Thoen. La raison ? La comédienne a eu le malheur de confier qu'elle ne savait pas coudre... &lt;/p&gt;&lt;p&gt;&lt;em&gt;Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL&lt;/em&gt;.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</description>
-      <ns5:encoded>&lt;p&gt;La victime du jour s'appelle Valérie Mairesse. Les coupables ? Christophe Beaugrand et Sébastien Thoen. La raison ? La comédienne a eu le malheur de confier qu'elle ne savait pas coudre... &lt;/p&gt;&lt;p&gt;&lt;em&gt;Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL&lt;/em&gt;.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;&lt;p&gt;Hébergé par Audiomeans. Visitez &lt;a href="https://www.audiomeans.fr/politique-de-confidentialite"&gt;audiomeans.fr/politique-de-confidentialite&lt;/a&gt; pour plus d'informations.&lt;/p&gt;</ns5:encoded>
-      <pubDate>Tue, 15 Dec 2026 16:58:00 GMT</pubDate>
-      <enclosure url="https://audio.audiomeans.fr/file/tNNeEulsva/c6de694b-e5c7-4786-9070-d7029cf2d562.mp3?_=1797350284" length="4077688" type="audio/mpeg" />
-      <link>https://www.rtl.fr/programmes/les-grosses-tetes</link>
-      <itunes:summary>La victime du jour s'appelle Valérie Mairesse. Les coupables ? Christophe Beaugrand et Sébastien Thoen. La raison ? La comédienne a eu le malheur de confier qu'elle ne savait pas coudre...
-Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.
-
-Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</itunes:summary>
-      <ns3:description>La victime du jour s'appelle Valérie Mairesse. Les coupables ? Christophe Beaugrand et Sébastien Thoen. La raison ? La comédienne a eu le malheur de confier qu'elle ne savait pas coudre...
-Retrouvez tous les jours le meilleur des Grosses Têtes en podcast sur RTL.fr et l'application RTL.
-
-Hébergé par Audiomeans. Visitez audiomeans.fr/politique-de-confidentialite pour plus d'informations.</ns3:description>
-      <itunes:author>Laurent Ruquier</itunes:author>
-      <author>Laurent Ruquier</author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:subtitle>La victime du jour s'appelle Valérie Mairesse. Les coupables ? Christophe Beaugrand et Sébastien Thoen. La raison ? La comédienne a eu le malheur de confier qu'elle ne savait pas coudre...
-Retrouvez tous les jours le meilleur des Grosses Têtes en podc...</itunes:subtitle>
-      <itunes:block>no</itunes:block>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:duration>04:14</itunes:duration>
-      <itunes:image href="https://static.audiomeans.fr/img/episode/ef393d64-7135-4cbc-aed3-6d088e2351c2.jpg" />
-      <ns3:image href="https://static.audiomeans.fr/img/episode/ef393d64-7135-4cbc-aed3-6d088e2351c2.jpg" />
-      <ns4:person role="host">Laurent Ruquier</ns4:person>
-      <ns4:txt purpose="smartlink">https://audmns.com/SSYuErG</ns4:txt>
       <itunes:keywords>Divertissement,bonus,Laurent Ruquier,Humour,Culture,Les Grosses Têtes</itunes:keywords>
     </item>
     <item>
